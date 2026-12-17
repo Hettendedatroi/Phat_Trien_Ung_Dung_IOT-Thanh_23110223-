@@ -1,0 +1,1023 @@
+2026-12-18 00:39:04.121 | [70245] DHT: T=23.6C H=66.0%
+2026-12-18 00:39:04.121 | [70258] HB: safety beat=3402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:06.119 | [72245] DHT: T=23.6C H=65.6%
+2026-12-18 00:39:06.130 | [72258] HB: safety beat=3502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:08.106 | [74245] DHT: T=23.6C H=65.3%
+2026-12-18 00:39:08.134 | [74258] HB: safety beat=3602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:10.113 | [76245] DHT: T=23.6C H=64.9%
+2026-12-18 00:39:10.133 | [76258] HB: safety beat=3702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:12.106 | [78245] DHT: T=23.6C H=64.7%
+2026-12-18 00:39:12.132 | [78258] HB: safety beat=3802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:14.106 | [80245] DHT: T=23.6C H=64.5%
+2026-12-18 00:39:14.132 | [80258] HB: safety beat=3902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:16.110 | [82245] DHT: T=23.6C H=64.4%
+2026-12-18 00:39:16.134 | [82258] HB: safety beat=4002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:18.115 | [84251] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:39:18.136 | [84258] HB: safety beat=4102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:20.136 | [86257] DHT: T=-11.8C H=32.1%
+2026-12-18 00:39:20.137 | [86258] HB: safety beat=4202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:22.115 | [88245] DHT: T=23.6C H=64.1%
+2026-12-18 00:39:22.118 | [88258] HB: safety beat=4302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:24.130 | [90245] DHT: T=23.6C H=64.0%
+2026-12-18 00:39:24.131 | [90258] HB: safety beat=4402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:26.184 | [92246] DHT: T=23.6C H=63.9%
+2026-12-18 00:39:26.211 | [92258] HB: safety beat=4502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:28.105 | [94246] DHT: T=23.6C H=63.9%
+2026-12-18 00:39:28.137 | [94259] HB: safety beat=4602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:30.106 | [96245] DHT: T=23.6C H=66.2%
+2026-12-18 00:39:30.131 | [96258] HB: safety beat=4702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:32.108 | [98245] DHT: T=23.6C H=67.4%
+2026-12-18 00:39:32.137 | [98259] HB: safety beat=4802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:34.113 | [100245] DHT: T=23.6C H=67.3%
+2026-12-18 00:39:34.138 | [100259] HB: safety beat=4902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:36.126 | [102245] DHT: T=23.6C H=66.8%
+2026-12-18 00:39:36.127 | [102258] HB: safety beat=5002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:38.118 | [104245] DHT: T=23.6C H=66.5%
+2026-12-18 00:39:38.125 | [104258] HB: safety beat=5102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:40.118 | [106245] DHT: T=23.6C H=66.3%
+2026-12-18 00:39:40.132 | [106258] HB: safety beat=5202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:42.104 | [108245] DHT: T=23.6C H=66.0%
+2026-12-18 00:39:42.133 | [108258] HB: safety beat=5302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:44.109 | [110245] DHT: T=23.6C H=65.7%
+2026-12-18 00:39:44.133 | [110258] HB: safety beat=5402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:46.108 | [112245] DHT: T=23.6C H=65.4%
+2026-12-18 00:39:46.140 | [112259] HB: safety beat=5502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:48.112 | [114245] DHT: T=23.6C H=65.1%
+2026-12-18 00:39:48.115 | [114258] HB: safety beat=5602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:50.119 | [116245] DHT: T=23.6C H=64.8%
+2026-12-18 00:39:50.121 | [116258] HB: safety beat=5702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:52.121 | [118251] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:39:52.127 | [118258] HB: safety beat=5802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:39:54.101 | [120245] DHT: T=23.6C H=64.9%
+2026-12-18 00:39:54.137 | [120258] HB: safety beat=5902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:56.117 | [122245] DHT: T=23.6C H=64.8%
+2026-12-18 00:39:56.213 | [122258] HB: safety beat=6002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:39:58.106 | [124245] DHT: T=23.6C H=64.7%
+2026-12-18 00:39:58.137 | [124258] HB: safety beat=6102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:00.107 | [126245] DHT: T=23.5C H=64.5%
+2026-12-18 00:40:00.132 | [126258] HB: safety beat=6202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:02.119 | [128245] DHT: T=23.6C H=64.5%
+2026-12-18 00:40:02.133 | [128258] HB: safety beat=6302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:04.109 | [130245] DHT: T=23.6C H=64.6%
+2026-12-18 00:40:04.139 | [130258] HB: safety beat=6402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:06.114 | [132245] DHT: T=23.6C H=64.6%
+2026-12-18 00:40:06.118 | [132258] HB: safety beat=6502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:40:08.120 | [134245] DHT: T=23.6C H=64.5%
+2026-12-18 00:40:08.122 | [134258] HB: safety beat=6602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:40:10.018 | [136138] CMD: ON id=45a772b12157
+2026-12-18 00:40:10.018 | [136139] -> CHAY (duty=90%, toi da 20 s)
+2026-12-18 00:40:10.019 | [136139] ACK 45a772b12157: ok (da bat bom)
+2026-12-18 00:40:10.110 | [136245] DHT: T=23.6C H=64.4%
+2026-12-18 00:40:10.130 | [136258] HB: safety beat=6702 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:12.108 | [138245] DHT: T=23.6C H=64.4%
+2026-12-18 00:40:12.133 | [138258] HB: safety beat=6802 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:14.106 | [140245] DHT: T=23.6C H=64.2%
+2026-12-18 00:40:14.132 | [140258] HB: safety beat=6902 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:14.527 | [140658] CMD: ON id=85b98b819477
+2026-12-18 00:40:14.528 | [140658] TU CHOI: dang CHAY, khong gia han thoi gian
+2026-12-18 00:40:14.530 | [140659] ACK 85b98b819477: rejected (dang CHAY, khong gia han)
+2026-12-18 00:40:14.733 | [140858] CMD: ON id=ff0e752208fc
+2026-12-18 00:40:14.734 | [140858] TU CHOI: dang CHAY, khong gia han thoi gian
+2026-12-18 00:40:14.734 | [140859] ACK ff0e752208fc: rejected (dang CHAY, khong gia han)
+2026-12-18 00:40:15.048 | [141178] CMD: ON id=8b4d83171ee8
+2026-12-18 00:40:15.048 | [141178] TU CHOI: dang CHAY, khong gia han thoi gian
+2026-12-18 00:40:15.051 | [141179] ACK 8b4d83171ee8: rejected (dang CHAY, khong gia han)
+2026-12-18 00:40:16.101 | [142245] DHT: T=23.6C H=64.1%
+2026-12-18 00:40:16.139 | [142258] HB: safety beat=7002 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:16.284 | [142418] CMD: ON id=2fbe278b2095
+2026-12-18 00:40:16.285 | [142418] TU CHOI: dang CHAY, khong gia han thoi gian
+2026-12-18 00:40:16.288 | [142419] ACK 2fbe278b2095: rejected (dang CHAY, khong gia han)
+2026-12-18 00:40:18.099 | [144246] DHT: T=23.6C H=63.9%
+2026-12-18 00:40:18.130 | [144258] HB: safety beat=7102 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:20.105 | [146245] DHT: T=23.6C H=63.8%
+2026-12-18 00:40:20.149 | [146258] HB: safety beat=7202 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:22.106 | [148245] DHT: T=23.6C H=63.7%
+2026-12-18 00:40:22.132 | [148258] HB: safety beat=7302 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:24.106 | [150252] DHT: T=-11.8C H=31.8%
+2026-12-18 00:40:24.138 | [150258] HB: safety beat=7402 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:26.150 | [152245] DHT: T=23.6C H=63.7%
+2026-12-18 00:40:26.160 | [152258] HB: safety beat=7502 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:28.114 | [154245] DHT: T=23.6C H=63.6%
+2026-12-18 00:40:28.114 | [154258] HB: safety beat=7602 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:40:30.021 | [156158] -> DUNG (het gio)
+2026-12-18 00:40:30.055 | [156178] CMD: ON id=ad23ab29fe26
+2026-12-18 00:40:30.057 | [156178] TU CHOI: dang cooldown, con 4980 ms
+2026-12-18 00:40:30.058 | [156179] ACK ad23ab29fe26: rejected (dang cooldown)
+2026-12-18 00:40:30.101 | [156245] DHT: T=23.6C H=63.6%
+2026-12-18 00:40:30.127 | [156258] HB: safety beat=7702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:32.103 | [158245] DHT: T=23.6C H=63.6%
+2026-12-18 00:40:32.136 | [158258] HB: safety beat=7802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:32.486 | [158618] CMD: OFF id=d61e5cf6645e
+2026-12-18 00:40:32.487 | [158619] ACK d61e5cf6645e: ok (bom dang tat)
+2026-12-18 00:40:34.099 | [160245] DHT: T=23.6C H=63.5%
+2026-12-18 00:40:34.126 | [160258] HB: safety beat=7902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:34.942 | [161078] CMD: OFF id=7976d47acbca
+2026-12-18 00:40:34.945 | [161079] ACK 7976d47acbca: ok (bom dang tat)
+2026-12-18 00:40:36.127 | [162246] DHT: T=23.6C H=63.5%
+2026-12-18 00:40:36.128 | [162258] HB: safety beat=8002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:36.325 | [162458] CMD: OFF id=92800ee399f8
+2026-12-18 00:40:36.326 | [162459] ACK 92800ee399f8: ok (bom dang tat)
+2026-12-18 00:40:38.113 | [164245] DHT: T=23.6C H=63.5%
+2026-12-18 00:40:38.118 | [164258] HB: safety beat=8102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:40:39.751 | [165878] CMD: ON id=18e51b9a9056
+2026-12-18 00:40:39.752 | [165879] -> CHAY (duty=90%, toi da 20 s)
+2026-12-18 00:40:39.753 | [165879] ACK 18e51b9a9056: ok (da bat bom)
+2026-12-18 00:40:40.110 | [166245] DHT: T=23.6C H=63.4%
+2026-12-18 00:40:40.127 | [166258] HB: safety beat=8202 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:42.104 | [168245] DHT: T=23.6C H=63.4%
+2026-12-18 00:40:42.131 | [168258] HB: safety beat=8302 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:44.116 | [170245] DHT: T=23.6C H=63.4%
+2026-12-18 00:40:44.132 | [170258] HB: safety beat=8402 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:46.112 | [172245] DHT: T=23.6C H=63.5%
+2026-12-18 00:40:46.118 | [172258] HB: safety beat=8502 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:40:48.113 | [174245] DHT: T=23.6C H=63.7%
+2026-12-18 00:40:48.115 | [174258] HB: safety beat=8602 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:40:50.099 | [176245] DHT: T=23.6C H=63.8%
+2026-12-18 00:40:50.127 | [176258] HB: safety beat=8702 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:52.103 | [178245] DHT: T=23.6C H=63.8%
+2026-12-18 00:40:52.126 | [178258] HB: safety beat=8802 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:54.105 | [180245] DHT: T=23.6C H=63.8%
+2026-12-18 00:40:54.133 | [180258] HB: safety beat=8902 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:56.127 | [182252] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:40:56.158 | [182258] -> LOI (cam bien NaN)
+2026-12-18 00:40:56.159 | [182259] HB: safety beat=9002 state=LOI mqtt=UP queue=0/10 drop=0
+2026-12-18 00:40:58.113 | [184245] DHT: T=23.6C H=63.7%
+2026-12-18 00:40:58.113 | [184258] HB: safety beat=9102 state=LOI mqtt=UP queue=1/10 drop=0
+2026-12-18 00:40:59.124 | [185258] -> DUNG (het loi, ve trang thai an toan)
+2026-12-18 00:41:00.120 | [186245] DHT: T=23.6C H=63.6%
+2026-12-18 00:41:00.122 | [186258] HB: safety beat=9202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:02.100 | [188245] DHT: T=23.6C H=63.8%
+2026-12-18 00:41:02.129 | [188258] HB: safety beat=9302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:04.104 | [190245] DHT: T=23.6C H=64.2%
+2026-12-18 00:41:04.130 | [190258] HB: safety beat=9402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:06.121 | [192245] DHT: T=23.6C H=64.3%
+2026-12-18 00:41:06.122 | [192258] HB: safety beat=9502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:08.110 | [194245] DHT: T=23.6C H=64.2%
+2026-12-18 00:41:08.112 | [194258] HB: safety beat=9602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:10.118 | [196245] DHT: T=23.6C H=64.4%
+2026-12-18 00:41:10.125 | [196258] HB: safety beat=9702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:12.100 | [198245] DHT: T=23.6C H=64.2%
+2026-12-18 00:41:12.127 | [198258] HB: safety beat=9802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:14.107 | [200245] DHT: T=23.6C H=64.0%
+2026-12-18 00:41:14.128 | [200258] HB: safety beat=9902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:16.099 | [202246] DHT: T=23.6C H=63.9%
+2026-12-18 00:41:16.125 | [202258] HB: safety beat=10002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:18.104 | [204245] DHT: T=23.6C H=63.8%
+2026-12-18 00:41:18.130 | [204258] HB: safety beat=10102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:20.115 | [206245] DHT: T=23.6C H=63.6%
+2026-12-18 00:41:20.116 | [206258] HB: safety beat=10202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:22.112 | [208245] DHT: T=23.6C H=63.8%
+2026-12-18 00:41:22.114 | [208258] HB: safety beat=10302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:24.100 | [210245] DHT: T=23.6C H=64.1%
+2026-12-18 00:41:24.128 | [210258] HB: safety beat=10402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:26.115 | [212245] DHT: T=23.6C H=64.2%
+2026-12-18 00:41:26.133 | [212258] HB: safety beat=10502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:28.104 | [214251] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:41:28.135 | [214258] HB: safety beat=10602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:30.107 | [216245] DHT: T=23.6C H=64.2%
+2026-12-18 00:41:30.110 | [216258] HB: safety beat=10702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:32.111 | [218245] DHT: T=23.6C H=64.1%
+2026-12-18 00:41:32.113 | [218258] HB: safety beat=10802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:33.037 | [219178] CMD: ON id=ed5123de8155
+2026-12-18 00:41:33.044 | [219179] -> CHAY (duty=90%, toi da 20 s)
+2026-12-18 00:41:33.044 | [219179] ACK ed5123de8155: ok (da bat bom)
+2026-12-18 00:41:34.113 | [220245] DHT: T=23.6C H=64.0%
+2026-12-18 00:41:34.116 | [220258] HB: safety beat=10902 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:36.151 | [222246] DHT: T=23.6C H=63.9%
+2026-12-18 00:41:36.152 | [222258] HB: safety beat=11002 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:38.114 | [224246] DHT: T=23.6C H=63.8%
+2026-12-18 00:41:38.118 | [224258] HB: safety beat=11102 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:40.097 | [226245] DHT: T=23.6C H=63.8%
+2026-12-18 00:41:40.128 | [226258] HB: safety beat=11202 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:42.103 | [228245] DHT: T=23.6C H=63.7%
+2026-12-18 00:41:42.126 | [228258] HB: safety beat=11302 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:44.108 | [230245] DHT: T=23.6C H=63.5%
+2026-12-18 00:41:44.129 | [230258] HB: safety beat=11402 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:41:46.107 | [232245] DHT: T=23.6C H=63.5%
+2026-12-18 00:41:46.112 | [232258] HB: safety beat=11502 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:48.108 | [234245] DHT: T=23.6C H=63.6%
+2026-12-18 00:41:48.116 | [234258] HB: safety beat=11602 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:50.111 | [236246] DHT: T=23.6C H=63.7%
+2026-12-18 00:41:50.118 | [236258] HB: safety beat=11702 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:52.114 | [238245] DHT: T=23.6C H=63.7%
+2026-12-18 00:41:52.117 | [238258] HB: safety beat=11802 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:53.052 | [239198] -> DUNG (het gio)
+2026-12-18 00:41:54.112 | [240245] DHT: T=23.6C H=63.7%
+2026-12-18 00:41:54.113 | [240258] HB: safety beat=11902 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:56.108 | [242246] DHT: T=23.6C H=63.9%
+2026-12-18 00:41:56.111 | [242258] HB: safety beat=12002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:41:58.107 | [244246] DHT: T=23.6C H=65.5%
+2026-12-18 00:41:58.110 | [244258] HB: safety beat=12102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:00.111 | [246252] DHT: T=-11.8C H=32.7%
+2026-12-18 00:42:00.114 | [246258] HB: safety beat=12202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:02.115 | [248245] DHT: T=23.6C H=65.6%
+2026-12-18 00:42:02.119 | [248258] HB: safety beat=12302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:04.100 | [250245] DHT: T=23.6C H=65.3%
+2026-12-18 00:42:04.128 | [250258] HB: safety beat=12402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:06.106 | [252245] DHT: T=23.6C H=65.2%
+2026-12-18 00:42:06.131 | [252259] HB: safety beat=12502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:08.104 | [254245] DHT: T=23.6C H=65.0%
+2026-12-18 00:42:08.130 | [254258] HB: safety beat=12602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:10.105 | [256245] DHT: T=23.6C H=64.9%
+2026-12-18 00:42:10.118 | [256258] HB: safety beat=12702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:12.109 | [258245] DHT: T=23.6C H=64.7%
+2026-12-18 00:42:12.111 | [258258] HB: safety beat=12802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:14.105 | [260245] DHT: T=23.6C H=64.6%
+2026-12-18 00:42:14.128 | [260258] HB: safety beat=12902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:16.103 | [262245] DHT: T=23.6C H=64.6%
+2026-12-18 00:42:16.130 | [262258] HB: safety beat=13002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:18.111 | [264245] DHT: T=23.6C H=64.4%
+2026-12-18 00:42:18.132 | [264258] HB: safety beat=13102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:20.108 | [266245] DHT: T=23.6C H=64.3%
+2026-12-18 00:42:20.111 | [266258] HB: safety beat=13202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:22.116 | [268245] DHT: T=23.6C H=64.1%
+2026-12-18 00:42:22.117 | [268258] HB: safety beat=13302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:24.103 | [270245] DHT: T=23.6C H=64.0%
+2026-12-18 00:42:24.129 | [270258] HB: safety beat=13402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:26.105 | [272246] DHT: T=23.6C H=63.9%
+2026-12-18 00:42:26.130 | [272258] HB: safety beat=13502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:28.106 | [274245] DHT: T=23.6C H=63.8%
+2026-12-18 00:42:28.110 | [274258] HB: safety beat=13602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:30.109 | [276245] DHT: T=23.6C H=63.6%
+2026-12-18 00:42:30.114 | [276258] HB: safety beat=13702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:31.140 | [277278] CMD: OFF id=b7b4fcea32ef
+2026-12-18 00:42:31.141 | [277279] ACK b7b4fcea32ef: ok (bom dang tat)
+2026-12-18 00:42:32.115 | [278252] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:42:32.116 | [278258] HB: safety beat=13802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:34.094 | [280245] DHT: T=23.6C H=63.6%
+2026-12-18 00:42:34.124 | [280258] HB: safety beat=13902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:35.402 | [281538] CMD: STATUS id=4664609958f3
+2026-12-18 00:42:35.410 | [281539] STATE=DUNG duty=90% mqtt=1 queue=0/10 sent=140 drop=0 pubfail=0
+2026-12-18 00:42:35.414 | [281539] ACK 4664609958f3: ok (status)
+2026-12-18 00:42:36.113 | [282246] DHT: T=23.6C H=63.6%
+2026-12-18 00:42:36.121 | [282258] HB: safety beat=14002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:38.097 | [284245] DHT: T=23.6C H=63.5%
+2026-12-18 00:42:38.124 | [284258] HB: safety beat=14102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:40.109 | [286245] DHT: T=23.6C H=63.5%
+2026-12-18 00:42:40.134 | [286258] HB: safety beat=14202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:42.104 | [288245] DHT: T=23.6C H=63.5%
+2026-12-18 00:42:42.127 | [288258] HB: safety beat=14302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:44.114 | [290245] DHT: T=23.6C H=63.7%
+2026-12-18 00:42:44.114 | [290258] HB: safety beat=14402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:46.114 | [292246] DHT: T=23.6C H=63.9%
+2026-12-18 00:42:46.115 | [292258] HB: safety beat=14502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:48.111 | [294245] DHT: T=23.6C H=64.5%
+2026-12-18 00:42:48.121 | [294258] HB: safety beat=14602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:42:50.102 | [296245] DHT: T=23.6C H=64.5%
+2026-12-18 00:42:50.119 | [296258] HB: safety beat=14702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:52.104 | [298245] DHT: T=23.6C H=65.7%
+2026-12-18 00:42:52.120 | [298258] HB: safety beat=14802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:54.095 | [300245] DHT: T=23.6C H=66.1%
+2026-12-18 00:42:54.124 | [300258] HB: safety beat=14902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:56.102 | [302245] DHT: T=23.6C H=66.1%
+2026-12-18 00:42:56.127 | [302258] HB: safety beat=15002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:42:58.104 | [304245] DHT: T=23.6C H=65.8%
+2026-12-18 00:42:58.112 | [304258] HB: safety beat=15102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:00.105 | [306245] DHT: T=23.6C H=65.6%
+2026-12-18 00:43:00.111 | [306258] HB: safety beat=15202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:02.112 | [308245] DHT: T=23.6C H=66.1%
+2026-12-18 00:43:02.112 | [308258] HB: safety beat=15302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:04.116 | [310252] DHT: T=-11.8C H=33.0%
+2026-12-18 00:43:04.122 | [310258] HB: safety beat=15402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:06.098 | [312245] DHT: T=23.6C H=66.4%
+2026-12-18 00:43:06.130 | [312258] HB: safety beat=15502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:08.101 | [314245] DHT: T=23.6C H=68.2%
+2026-12-18 00:43:08.127 | [314258] HB: safety beat=15602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:10.105 | [316245] DHT: T=23.6C H=68.3%
+2026-12-18 00:43:10.130 | [316258] HB: safety beat=15702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:12.144 | [318245] DHT: T=23.6C H=68.4%
+2026-12-18 00:43:12.146 | [318258] HB: safety beat=15802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:14.107 | [320245] DHT: T=23.6C H=67.8%
+2026-12-18 00:43:14.119 | [320258] HB: safety beat=15902 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:16.112 | [322245] DHT: T=23.6C H=67.6%
+2026-12-18 00:43:16.114 | [322258] HB: safety beat=16002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:18.094 | [324245] DHT: T=23.6C H=67.5%
+2026-12-18 00:43:18.124 | [324258] HB: safety beat=16102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:20.095 | [326245] DHT: T=23.6C H=67.8%
+2026-12-18 00:43:20.120 | [326258] HB: safety beat=16202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:22.106 | [328245] DHT: T=23.6C H=68.1%
+2026-12-18 00:43:22.124 | [328258] HB: safety beat=16302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:24.099 | [330245] DHT: T=23.6C H=67.7%
+2026-12-18 00:43:24.127 | [330258] HB: safety beat=16402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:26.102 | [332245] DHT: T=23.6C H=67.2%
+2026-12-18 00:43:26.128 | [332258] HB: safety beat=16502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:28.105 | [334245] DHT: T=23.6C H=67.8%
+2026-12-18 00:43:28.148 | [334258] HB: safety beat=16602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:30.105 | [336245] DHT: T=23.5C H=67.6%
+2026-12-18 00:43:30.106 | [336258] HB: safety beat=16702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:32.126 | [338245] DHT: T=23.5C H=67.6%
+2026-12-18 00:43:32.127 | [338258] HB: safety beat=16802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:34.111 | [340245] DHT: T=23.6C H=67.6%
+2026-12-18 00:43:34.112 | [340258] HB: safety beat=16902 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:36.114 | [342252] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:43:36.117 | [342258] HB: safety beat=17002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:38.101 | [344245] DHT: T=23.5C H=67.5%
+2026-12-18 00:43:38.126 | [344258] HB: safety beat=17102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:40.102 | [346245] DHT: T=23.6C H=67.3%
+2026-12-18 00:43:40.133 | [346258] HB: safety beat=17202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:42.107 | [348245] DHT: T=23.6C H=67.0%
+2026-12-18 00:43:42.109 | [348258] HB: safety beat=17302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:44.115 | [350245] DHT: T=23.5C H=66.9%
+2026-12-18 00:43:44.119 | [350258] HB: safety beat=17402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:46.097 | [352245] DHT: T=23.5C H=67.0%
+2026-12-18 00:43:46.123 | [352258] HB: safety beat=17502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:48.099 | [354245] DHT: T=23.6C H=66.5%
+2026-12-18 00:43:48.127 | [354258] HB: safety beat=17602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:50.106 | [356245] DHT: T=23.5C H=66.0%
+2026-12-18 00:43:50.127 | [356258] HB: safety beat=17702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:52.106 | [358245] DHT: T=23.5C H=66.9%
+2026-12-18 00:43:52.111 | [358258] HB: safety beat=17802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:54.113 | [360245] DHT: T=23.5C H=68.0%
+2026-12-18 00:43:54.115 | [360258] HB: safety beat=17902 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:43:56.117 | [362245] DHT: T=23.5C H=67.4%
+2026-12-18 00:43:56.123 | [362258] HB: safety beat=18002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:43:58.149 | [364245] DHT: T=23.5C H=67.0%
+2026-12-18 00:43:58.150 | [364258] HB: safety beat=18102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:00.094 | [366245] DHT: T=23.5C H=66.5%
+2026-12-18 00:44:00.121 | [366258] HB: safety beat=18202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:02.109 | [368245] DHT: T=23.5C H=66.3%
+2026-12-18 00:44:02.126 | [368258] HB: safety beat=18302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:04.103 | [370245] DHT: T=23.5C H=66.1%
+2026-12-18 00:44:04.132 | [370258] HB: safety beat=18402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:06.106 | [372245] DHT: T=23.5C H=65.8%
+2026-12-18 00:44:06.107 | [372258] HB: safety beat=18502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:08.105 | [374252] DHT: T=11.7C H=32.9%
+2026-12-18 00:44:08.106 | [374258] HB: safety beat=18602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:10.116 | [376245] DHT: T=23.5C H=65.4%
+2026-12-18 00:44:10.117 | [376258] HB: safety beat=18702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:12.112 | [378245] DHT: T=23.5C H=65.3%
+2026-12-18 00:44:12.113 | [378258] HB: safety beat=18802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:14.091 | [380245] DHT: T=23.5C H=65.1%
+2026-12-18 00:44:14.137 | [380258] HB: safety beat=18902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:16.096 | [382245] DHT: T=23.5C H=64.9%
+2026-12-18 00:44:16.122 | [382258] HB: safety beat=19002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:18.104 | [384245] DHT: T=23.5C H=65.1%
+2026-12-18 00:44:18.122 | [384258] HB: safety beat=19102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:20.099 | [386245] DHT: T=23.5C H=65.6%
+2026-12-18 00:44:20.124 | [386258] HB: safety beat=19202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:22.110 | [388245] DHT: T=23.5C H=66.3%
+2026-12-18 00:44:22.125 | [388258] HB: safety beat=19302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:24.101 | [390245] DHT: T=23.5C H=66.3%
+2026-12-18 00:44:24.103 | [390258] HB: safety beat=19402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:26.108 | [392245] DHT: T=23.5C H=66.1%
+2026-12-18 00:44:26.110 | [392258] HB: safety beat=19502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:28.166 | [394246] DHT: T=23.5C H=65.8%
+2026-12-18 00:44:28.167 | [394258] HB: safety beat=19602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:30.097 | [396245] DHT: T=23.5C H=65.4%
+2026-12-18 00:44:30.123 | [396258] HB: safety beat=19702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:32.098 | [398245] DHT: T=23.5C H=65.2%
+2026-12-18 00:44:32.123 | [398258] HB: safety beat=19802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:34.108 | [400245] DHT: T=23.5C H=66.2%
+2026-12-18 00:44:34.123 | [400258] HB: safety beat=19902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:36.102 | [402245] DHT: T=23.5C H=67.0%
+2026-12-18 00:44:36.109 | [402258] HB: safety beat=20002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:38.108 | [404245] DHT: T=23.5C H=66.7%
+2026-12-18 00:44:38.111 | [404258] HB: safety beat=20102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:40.109 | [406251] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:44:40.112 | [406258] HB: safety beat=20202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:42.093 | [408245] DHT: T=23.5C H=66.8%
+2026-12-18 00:44:42.115 | [408258] HB: safety beat=20302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:44.094 | [410245] DHT: T=23.5C H=66.9%
+2026-12-18 00:44:44.126 | [410258] HB: safety beat=20402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:46.092 | [412245] DHT: T=23.5C H=66.7%
+2026-12-18 00:44:46.121 | [412258] HB: safety beat=20502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:48.096 | [414245] DHT: T=23.5C H=66.4%
+2026-12-18 00:44:48.124 | [414258] HB: safety beat=20602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:50.099 | [416245] DHT: T=23.5C H=66.2%
+2026-12-18 00:44:50.123 | [416258] HB: safety beat=20702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:44:52.098 | [418245] DHT: T=23.5C H=66.1%
+2026-12-18 00:44:52.129 | [418258] HB: safety beat=20802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:54.105 | [420245] DHT: T=23.5C H=66.5%
+2026-12-18 00:44:54.113 | [420258] HB: safety beat=20902 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:56.106 | [422245] DHT: T=23.5C H=66.6%
+2026-12-18 00:44:56.110 | [422258] HB: safety beat=21002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:44:58.113 | [424245] DHT: T=23.5C H=66.4%
+2026-12-18 00:44:58.142 | [424258] HB: safety beat=21102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:00.101 | [426245] DHT: T=23.5C H=66.0%
+2026-12-18 00:45:00.120 | [426258] HB: safety beat=21202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:02.098 | [428245] DHT: T=23.5C H=65.7%
+2026-12-18 00:45:02.124 | [428258] HB: safety beat=21302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:04.099 | [430245] DHT: T=23.5C H=65.4%
+2026-12-18 00:45:04.146 | [430258] HB: safety beat=21402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:06.102 | [432245] DHT: T=23.5C H=65.1%
+2026-12-18 00:45:06.104 | [432258] HB: safety beat=21502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:08.108 | [434245] DHT: T=23.5C H=64.9%
+2026-12-18 00:45:08.121 | [434258] HB: safety beat=21602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:10.089 | [436245] DHT: T=23.5C H=64.7%
+2026-12-18 00:45:10.119 | [436258] HB: safety beat=21702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:12.110 | [438252] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:45:12.112 | [438258] HB: safety beat=21802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:14.092 | [440245] DHT: T=23.5C H=64.5%
+2026-12-18 00:45:14.117 | [440258] HB: safety beat=21902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:16.101 | [442245] DHT: T=23.5C H=64.4%
+2026-12-18 00:45:16.124 | [442258] HB: safety beat=22002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:18.108 | [444245] DHT: T=23.5C H=64.4%
+2026-12-18 00:45:18.109 | [444258] HB: safety beat=22102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:20.103 | [446245] DHT: T=23.5C H=64.2%
+2026-12-18 00:45:20.115 | [446258] HB: safety beat=22202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:22.104 | [448245] DHT: T=23.5C H=64.2%
+2026-12-18 00:45:22.117 | [448258] HB: safety beat=22302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:24.106 | [450245] DHT: T=23.5C H=64.1%
+2026-12-18 00:45:24.108 | [450258] HB: safety beat=22402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:26.113 | [452245] DHT: T=23.5C H=64.0%
+2026-12-18 00:45:26.114 | [452258] HB: safety beat=22502 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:28.131 | [454245] DHT: T=23.6C H=64.0%
+2026-12-18 00:45:28.172 | [454258] HB: safety beat=22602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:30.106 | [456246] DHT: T=23.5C H=63.9%
+2026-12-18 00:45:30.123 | [456258] HB: safety beat=22702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:32.096 | [458246] DHT: T=23.5C H=63.9%
+2026-12-18 00:45:32.126 | [458258] HB: safety beat=22802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:34.099 | [460246] DHT: T=23.5C H=63.8%
+2026-12-18 00:45:34.102 | [460258] HB: safety beat=22902 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:36.102 | [462245] DHT: T=23.5C H=64.1%
+2026-12-18 00:45:36.104 | [462258] HB: safety beat=23002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:38.108 | [464245] DHT: T=23.5C H=64.2%
+2026-12-18 00:45:38.108 | [464258] HB: safety beat=23102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:40.092 | [466245] DHT: T=23.5C H=64.4%
+2026-12-18 00:45:40.113 | [466258] HB: safety beat=23202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:42.101 | [468245] DHT: T=23.5C H=64.3%
+2026-12-18 00:45:42.123 | [468258] HB: safety beat=23302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:44.115 | [470251] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:45:44.116 | [470258] HB: safety beat=23402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:46.097 | [472245] DHT: T=23.5C H=64.8%
+2026-12-18 00:45:46.126 | [472258] HB: safety beat=23502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:48.101 | [474245] DHT: T=23.5C H=65.0%
+2026-12-18 00:45:48.103 | [474258] HB: safety beat=23602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:45:50.090 | [476245] DHT: T=23.5C H=65.2%
+2026-12-18 00:45:50.116 | [476258] HB: safety beat=23702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:52.098 | [478245] DHT: T=23.5C H=65.2%
+2026-12-18 00:45:52.125 | [478258] HB: safety beat=23802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:54.099 | [480245] DHT: T=23.5C H=65.4%
+2026-12-18 00:45:54.118 | [480258] HB: safety beat=23902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:45:56.097 | [482245] DHT: T=23.5C H=65.4%
+2026-12-18 00:45:56.125 | [482258] HB: safety beat=24002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:00.107 | [486245] DHT: T=23.6C H=65.2%
+2026-12-18 00:46:00.108 | [486258] HB: safety beat=24202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:02.087 | [488245] DHT: T=23.5C H=65.0%
+2026-12-18 00:46:02.113 | [488258] HB: safety beat=24302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:04.092 | [490245] DHT: T=23.5C H=64.8%
+2026-12-18 00:46:04.115 | [490258] HB: safety beat=24402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:06.094 | [492245] DHT: T=23.5C H=64.6%
+2026-12-18 00:46:06.115 | [492258] HB: safety beat=24502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:08.099 | [494245] DHT: T=23.5C H=64.5%
+2026-12-18 00:46:08.102 | [494258] HB: safety beat=24602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:10.099 | [496245] DHT: T=23.5C H=64.3%
+2026-12-18 00:46:10.101 | [496258] HB: safety beat=24702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:12.105 | [498245] DHT: T=23.5C H=64.6%
+2026-12-18 00:46:12.107 | [498258] HB: safety beat=24802 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:14.107 | [500245] DHT: T=23.6C H=64.8%
+2026-12-18 00:46:14.109 | [500258] HB: safety beat=24902 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:16.109 | [502251] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:46:16.111 | [502258] HB: safety beat=25002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:18.112 | [504258] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:46:18.114 | [504258] HB: safety beat=25102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:20.092 | [506245] DHT: T=23.5C H=65.0%
+2026-12-18 00:46:20.118 | [506258] HB: safety beat=25202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:22.093 | [508245] DHT: T=23.5C H=65.0%
+2026-12-18 00:46:22.122 | [508258] HB: safety beat=25302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:24.094 | [510245] DHT: T=23.6C H=65.4%
+2026-12-18 00:46:24.120 | [510258] HB: safety beat=25402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:26.099 | [512245] DHT: T=23.6C H=65.5%
+2026-12-18 00:46:26.127 | [512258] HB: safety beat=25502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:28.104 | [514245] DHT: T=23.6C H=65.4%
+2026-12-18 00:46:28.108 | [514258] HB: safety beat=25602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:30.088 | [516245] DHT: T=23.6C H=65.2%
+2026-12-18 00:46:30.113 | [516258] HB: safety beat=25702 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:32.087 | [518245] DHT: T=23.6C H=65.3%
+2026-12-18 00:46:32.118 | [518258] HB: safety beat=25802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:34.088 | [520245] DHT: T=23.6C H=65.3%
+2026-12-18 00:46:34.118 | [520259] HB: safety beat=25902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:36.093 | [522245] DHT: T=23.6C H=65.2%
+2026-12-18 00:46:36.119 | [522258] HB: safety beat=26002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:37.809 | [523938] CMD: ON id=a380198cd705
+2026-12-18 00:46:37.810 | [523939] -> CHAY (duty=90%, toi da 20 s)
+2026-12-18 00:46:37.811 | [523939] ACK a380198cd705: ok (da bat bom)
+2026-12-18 00:46:38.094 | [524245] DHT: T=23.6C H=65.1%
+2026-12-18 00:46:38.121 | [524258] HB: safety beat=26102 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:40.102 | [526245] DHT: T=23.6C H=64.8%
+2026-12-18 00:46:40.104 | [526258] HB: safety beat=26202 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:42.113 | [528245] DHT: T=23.6C H=64.9%
+2026-12-18 00:46:42.115 | [528258] HB: safety beat=26302 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:44.087 | [530245] DHT: T=23.6C H=65.0%
+2026-12-18 00:46:44.112 | [530258] HB: safety beat=26402 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:46.089 | [532245] DHT: T=23.6C H=65.2%
+2026-12-18 00:46:46.115 | [532258] HB: safety beat=26502 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:48.098 | [534245] DHT: T=23.6C H=65.3%
+2026-12-18 00:46:48.100 | [534258] HB: safety beat=26602 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:50.106 | [536251] DHT: T=-11.8C H=32.6%
+2026-12-18 00:46:50.109 | [536258] HB: safety beat=26702 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:46:52.104 | [538258] HB: safety beat=26802 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:52.108 | [538259] DHT: T=-11.8C H=32.5%
+2026-12-18 00:46:54.087 | [540245] DHT: T=23.6C H=64.9%
+2026-12-18 00:46:54.115 | [540258] HB: safety beat=26902 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:56.088 | [542245] DHT: T=23.6C H=64.7%
+2026-12-18 00:46:56.122 | [542258] HB: safety beat=27002 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:46:57.822 | [543958] -> DUNG (het gio)
+2026-12-18 00:46:58.101 | [544245] DHT: T=23.6C H=64.8%
+2026-12-18 00:46:58.103 | [544258] HB: safety beat=27102 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:00.182 | [546245] DHT: T=23.6C H=65.2%
+2026-12-18 00:47:00.183 | [546258] HB: safety beat=27202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:02.102 | [548245] DHT: T=23.6C H=65.1%
+2026-12-18 00:47:02.106 | [548258] HB: safety beat=27302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:04.091 | [550245] DHT: T=23.6C H=65.0%
+2026-12-18 00:47:04.116 | [550258] HB: safety beat=27402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:06.089 | [552245] DHT: T=23.6C H=64.8%
+2026-12-18 00:47:06.115 | [552258] HB: safety beat=27502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:08.102 | [554245] DHT: T=23.6C H=64.6%
+2026-12-18 00:47:08.103 | [554258] HB: safety beat=27602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:10.099 | [556245] DHT: T=23.6C H=64.4%
+2026-12-18 00:47:10.102 | [556258] HB: safety beat=27702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:12.107 | [558245] DHT: T=23.6C H=64.1%
+2026-12-18 00:47:12.110 | [558258] HB: safety beat=27802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:14.088 | [560245] DHT: T=23.6C H=64.0%
+2026-12-18 00:47:14.109 | [560258] HB: safety beat=27902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:16.103 | [562246] DHT: T=23.6C H=63.9%
+2026-12-18 00:47:16.106 | [562258] HB: safety beat=28002 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:18.087 | [564246] DHT: T=23.6C H=63.9%
+2026-12-18 00:47:18.116 | [564258] HB: safety beat=28102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:19.681 | [565818] CMD: PWM 90 id=a4897b260115
+2026-12-18 00:47:19.686 | [565819] Duty = 90%
+2026-12-18 00:47:19.688 | [565819] ACK a4897b260115: ok (da doi duty)
+2026-12-18 00:47:20.090 | [566245] DHT: T=23.6C H=63.8%
+2026-12-18 00:47:20.115 | [566258] HB: safety beat=28202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:22.107 | [568246] DHT: T=23.6C H=63.9%
+2026-12-18 00:47:22.107 | [568258] HB: safety beat=28302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:23.344 | [569498] CMD: PWM 60 id=a29454b3af97
+2026-12-18 00:47:23.348 | [569499] Duty = 60%
+2026-12-18 00:47:23.355 | [569499] ACK a29454b3af97: ok (da doi duty)
+2026-12-18 00:47:24.098 | [570251] DHT: T=-11.8C H=31.9%
+2026-12-18 00:47:24.101 | [570258] HB: safety beat=28402 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:26.104 | [572259] HB: safety beat=28502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:26.107 | [572259] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:47:28.102 | [574245] DHT: T=23.6C H=64.3%
+2026-12-18 00:47:28.112 | [574258] HB: safety beat=28602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:29.295 | [575158] CMD: PWM 70 id=77bffee9642e
+2026-12-18 00:47:29.296 | [575159] Duty = 70%
+2026-12-18 00:47:29.297 | [575159] ACK 77bffee9642e: ok (da doi duty)
+2026-12-18 00:47:30.103 | [576245] DHT: T=23.6C H=64.4%
+2026-12-18 00:47:30.107 | [576258] HB: safety beat=28702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:30.647 | [576798] CMD: PWM 70 id=2d990825e044
+2026-12-18 00:47:30.650 | [576799] Duty = 70%
+2026-12-18 00:47:30.651 | [576799] ACK 2d990825e044: ok (da doi duty)
+2026-12-18 00:47:32.086 | [578245] DHT: T=23.6C H=64.6%
+2026-12-18 00:47:32.111 | [578258] HB: safety beat=28802 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:34.088 | [580245] DHT: T=23.6C H=64.5%
+2026-12-18 00:47:34.114 | [580258] HB: safety beat=28902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:36.094 | [582245] DHT: T=23.6C H=64.6%
+2026-12-18 00:47:36.118 | [582258] HB: safety beat=29002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:38.100 | [584245] DHT: T=23.6C H=64.4%
+2026-12-18 00:47:38.119 | [584259] HB: safety beat=29102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:40.094 | [586245] DHT: T=23.6C H=64.4%
+2026-12-18 00:47:40.097 | [586258] HB: safety beat=29202 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:42.101 | [588245] DHT: T=23.6C H=64.2%
+2026-12-18 00:47:42.112 | [588258] HB: safety beat=29302 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:42.222 | [588358] CMD: ON id=e7772eaeca28
+2026-12-18 00:47:42.224 | [588359] -> CHAY (duty=70%, toi da 20 s)
+2026-12-18 00:47:42.227 | [588359] ACK e7772eaeca28: ok (da bat bom)
+2026-12-18 00:47:44.100 | [590245] DHT: T=23.6C H=64.1%
+2026-12-18 00:47:44.110 | [590258] HB: safety beat=29402 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:44.200 | [590338] CMD: OFF id=88451057c202
+2026-12-18 00:47:44.202 | [590339] -> DUNG (lenh OFF)
+2026-12-18 00:47:44.206 | [590339] ACK 88451057c202: ok (da tat bom)
+2026-12-18 00:47:46.090 | [592245] DHT: T=23.6C H=64.1%
+2026-12-18 00:47:46.110 | [592258] HB: safety beat=29502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:46.571 | [592718] CMD: OFF id=500076df12a0
+2026-12-18 00:47:46.572 | [592719] ACK 500076df12a0: ok (bom dang tat)
+2026-12-18 00:47:48.100 | [594245] DHT: T=23.6C H=64.2%
+2026-12-18 00:47:48.104 | [594258] HB: safety beat=29602 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:50.104 | [596245] DHT: T=23.6C H=64.6%
+2026-12-18 00:47:50.105 | [596258] HB: safety beat=29702 state=DUNG mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:50.601 | [596738] CMD: ON id=c8dfc7278799
+2026-12-18 00:47:50.602 | [596739] -> CHAY (duty=70%, toi da 20 s)
+2026-12-18 00:47:50.603 | [596739] ACK c8dfc7278799: ok (da bat bom)
+2026-12-18 00:47:52.087 | [598245] DHT: T=23.6C H=64.7%
+2026-12-18 00:47:52.119 | [598258] HB: safety beat=29802 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:54.091 | [600245] DHT: T=23.6C H=64.7%
+2026-12-18 00:47:54.116 | [600258] HB: safety beat=29902 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:47:56.130 | [602245] DHT: T=23.6C H=64.6%
+2026-12-18 00:47:56.131 | [602258] HB: safety beat=30002 state=CHAY mqtt=UP queue=1/10 drop=0
+2026-12-18 00:47:58.100 | [604251] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:47:58.120 | [604258] -> LOI (cam bien NaN)
+2026-12-18 00:47:58.121 | [604259] HB: safety beat=30102 state=LOI mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:00.102 | [606258] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:00.124 | [606278] HB: safety beat=30203 state=LOI mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:01.096 | [607258] -> DUNG (het loi, ve trang thai an toan)
+2026-12-18 00:48:02.094 | [608245] DHT: T=23.6C H=64.4%
+2026-12-18 00:48:02.134 | [608278] HB: safety beat=30303 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:04.093 | [610245] DHT: T=23.6C H=64.3%
+2026-12-18 00:48:04.135 | [610278] HB: safety beat=30403 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:06.090 | [612245] DHT: T=23.6C H=64.2%
+2026-12-18 00:48:06.119 | [612278] HB: safety beat=30503 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:08.095 | [614245] DHT: T=23.6C H=65.4%
+2026-12-18 00:48:08.121 | [614278] HB: safety beat=30603 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:09.507 | [615658] CMD: OFF id=4a3dbde12512
+2026-12-18 00:48:09.509 | [615659] ACK 4a3dbde12512: ok (bom dang tat)
+2026-12-18 00:48:10.051 | [616198] CMD: ON id=880c76ea0b3d
+2026-12-18 00:48:10.052 | [616199] -> CHAY (duty=70%, toi da 20 s)
+2026-12-18 00:48:10.052 | [616199] ACK 880c76ea0b3d: ok (da bat bom)
+2026-12-18 00:48:10.100 | [616246] DHT: T=23.7C H=67.1%
+2026-12-18 00:48:10.124 | [616278] HB: safety beat=30703 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:12.104 | [618245] DHT: T=23.6C H=67.2%
+2026-12-18 00:48:12.131 | [618278] HB: safety beat=30803 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:14.101 | [620245] DHT: T=23.6C H=66.7%
+2026-12-18 00:48:14.133 | [620278] HB: safety beat=30903 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:16.107 | [622245] DHT: T=23.6C H=66.1%
+2026-12-18 00:48:16.152 | [622278] HB: safety beat=31003 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:18.084 | [624245] DHT: T=23.6C H=65.5%
+2026-12-18 00:48:18.141 | [624278] HB: safety beat=31103 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:20.097 | [626245] DHT: T=23.6C H=65.1%
+2026-12-18 00:48:20.134 | [626278] HB: safety beat=31203 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:22.091 | [628245] DHT: T=23.6C H=64.8%
+2026-12-18 00:48:22.117 | [628278] HB: safety beat=31303 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:24.095 | [630245] DHT: T=23.6C H=64.6%
+2026-12-18 00:48:24.123 | [630278] HB: safety beat=31403 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:26.095 | [632245] DHT: T=23.6C H=66.5%
+2026-12-18 00:48:26.124 | [632278] HB: safety beat=31503 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:28.100 | [634246] DHT: T=23.6C H=69.5%
+2026-12-18 00:48:28.127 | [634278] HB: safety beat=31603 state=CHAY mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:30.145 | [636198] -> DUNG (het gio)
+2026-12-18 00:48:30.146 | [636245] DHT: T=23.7C H=73.9%
+2026-12-18 00:48:30.147 | [636278] HB: safety beat=31703 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:32.092 | [638246] DHT: T=23.7C H=76.3%
+2026-12-18 00:48:32.116 | [638278] HB: safety beat=31803 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:34.161 | [640316] HB: safety beat=31902 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:34.163 | [640316] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:36.154 | [642316] HB: safety beat=32002 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:36.160 | [642316] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:38.152 | [644316] HB: safety beat=32102 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:38.157 | [644316] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:40.186 | [646316] HB: safety beat=32202 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:40.186 | [646316] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:42.153 | [648316] HB: safety beat=32302 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:42.156 | [648316] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:42.819 | [648978] CMD: ON id=8b7628938f32
+2026-12-18 00:48:42.829 | [648979] TU CHOI: cam bien chua hop le, khong bat tai
+2026-12-18 00:48:42.830 | [648979] ACK 8b7628938f32: rejected (cam bien khong hop le)
+2026-12-18 00:48:44.164 | [650316] HB: safety beat=32402 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:44.165 | [650316] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:46.164 | [652316] HB: safety beat=32502 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:46.165 | [652316] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:48.162 | [654316] HB: safety beat=32602 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:48.164 | [654316] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:48:50.104 | [656245] DHT: T=23.8C H=75.4%
+2026-12-18 00:48:50.177 | [656318] HB: safety beat=32705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:52.091 | [658246] DHT: T=23.8C H=78.2%
+2026-12-18 00:48:52.170 | [658318] HB: safety beat=32805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:54.098 | [660245] DHT: T=23.9C H=81.9%
+2026-12-18 00:48:54.158 | [660318] HB: safety beat=32905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:56.093 | [662245] DHT: T=23.9C H=82.5%
+2026-12-18 00:48:56.159 | [662318] HB: safety beat=33005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:48:58.099 | [664245] DHT: T=23.9C H=80.3%
+2026-12-18 00:48:58.163 | [664318] HB: safety beat=33105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:00.144 | [666246] DHT: T=23.9C H=78.0%
+2026-12-18 00:49:00.374 | [666318] HB: safety beat=33205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:02.118 | [668246] DHT: T=23.9C H=75.6%
+2026-12-18 00:49:02.182 | [668318] HB: safety beat=33305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:04.086 | [670246] DHT: T=23.9C H=73.5%
+2026-12-18 00:49:04.168 | [670318] HB: safety beat=33405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:06.084 | [672246] DHT: T=23.9C H=71.7%
+2026-12-18 00:49:06.171 | [672318] HB: safety beat=33505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:08.087 | [674246] DHT: T=23.9C H=70.3%
+2026-12-18 00:49:08.171 | [674318] HB: safety beat=33605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:10.092 | [676245] DHT: T=23.9C H=69.1%
+2026-12-18 00:49:10.161 | [676318] HB: safety beat=33705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:12.092 | [678245] DHT: T=23.9C H=68.3%
+2026-12-18 00:49:12.159 | [678318] HB: safety beat=33805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:14.097 | [680253] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:49:14.162 | [680318] HB: safety beat=33905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:16.099 | [682245] DHT: T=23.9C H=67.6%
+2026-12-18 00:49:16.167 | [682318] HB: safety beat=34005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:18.107 | [684246] DHT: T=23.9C H=67.0%
+2026-12-18 00:49:18.168 | [684318] HB: safety beat=34105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:20.090 | [686245] DHT: T=23.8C H=66.5%
+2026-12-18 00:49:20.171 | [686318] HB: safety beat=34205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:22.085 | [688245] DHT: T=23.8C H=66.4%
+2026-12-18 00:49:22.155 | [688318] HB: safety beat=34305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:24.095 | [690245] DHT: T=23.8C H=66.5%
+2026-12-18 00:49:24.154 | [690318] HB: safety beat=34405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:26.089 | [692245] DHT: T=23.8C H=66.3%
+2026-12-18 00:49:26.156 | [692318] HB: safety beat=34505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:28.094 | [694245] DHT: T=23.8C H=66.2%
+2026-12-18 00:49:28.161 | [694318] HB: safety beat=34605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:30.127 | [696245] DHT: T=23.8C H=66.2%
+2026-12-18 00:49:30.328 | [696318] HB: safety beat=34705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:32.100 | [698245] DHT: T=23.8C H=66.1%
+2026-12-18 00:49:32.173 | [698318] HB: safety beat=34805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:34.080 | [700245] DHT: T=23.8C H=65.8%
+2026-12-18 00:49:34.167 | [700318] HB: safety beat=34905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:36.086 | [702246] DHT: T=23.8C H=65.5%
+2026-12-18 00:49:36.171 | [702318] HB: safety beat=35005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:38.092 | [704245] DHT: T=23.8C H=65.2%
+2026-12-18 00:49:38.159 | [704318] HB: safety beat=35105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:40.094 | [706245] DHT: T=23.8C H=65.0%
+2026-12-18 00:49:40.158 | [706318] HB: safety beat=35205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:42.106 | [708245] DHT: T=23.8C H=65.2%
+2026-12-18 00:49:42.159 | [708318] HB: safety beat=35305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:44.099 | [710246] DHT: T=23.8C H=65.5%
+2026-12-18 00:49:44.167 | [710318] HB: safety beat=35405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:46.111 | [712254] DHT: T=-11.9C H=32.7%
+2026-12-18 00:49:46.170 | [712318] HB: safety beat=35505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:48.082 | [714245] DHT: T=23.7C H=65.9%
+2026-12-18 00:49:48.172 | [714318] HB: safety beat=35605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:50.091 | [716245] DHT: T=23.7C H=65.7%
+2026-12-18 00:49:50.169 | [716318] HB: safety beat=35705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:52.086 | [718245] DHT: T=23.7C H=65.9%
+2026-12-18 00:49:52.152 | [718318] HB: safety beat=35805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:54.091 | [720245] DHT: T=23.7C H=66.1%
+2026-12-18 00:49:54.157 | [720318] HB: safety beat=35905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:56.095 | [722245] DHT: T=23.7C H=66.1%
+2026-12-18 00:49:56.163 | [722318] HB: safety beat=36005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:49:58.100 | [724245] DHT: T=23.7C H=66.0%
+2026-12-18 00:49:58.167 | [724318] HB: safety beat=36105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:00.166 | [726245] DHT: T=23.7C H=65.7%
+2026-12-18 00:50:00.242 | [726318] HB: safety beat=36205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:02.112 | [728246] DHT: T=23.7C H=65.4%
+2026-12-18 00:50:02.178 | [728318] HB: safety beat=36305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:04.079 | [730245] DHT: T=23.7C H=65.2%
+2026-12-18 00:50:04.174 | [730318] HB: safety beat=36405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:06.082 | [732245] DHT: T=23.7C H=65.0%
+2026-12-18 00:50:06.174 | [732318] HB: safety beat=36505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:08.089 | [734245] DHT: T=23.7C H=64.9%
+2026-12-18 00:50:08.171 | [734318] HB: safety beat=36605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:10.083 | [736245] DHT: T=23.7C H=64.9%
+2026-12-18 00:50:10.169 | [736318] HB: safety beat=36705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:12.087 | [738245] DHT: T=23.7C H=65.0%
+2026-12-18 00:50:12.155 | [738318] HB: safety beat=36805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:14.092 | [740245] DHT: T=23.7C H=65.9%
+2026-12-18 00:50:14.159 | [740318] HB: safety beat=36905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:16.100 | [742245] DHT: T=23.7C H=65.9%
+2026-12-18 00:50:16.160 | [742318] HB: safety beat=37005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:18.094 | [744254] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:50:18.161 | [744318] HB: safety beat=37105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:20.100 | [746245] DHT: T=23.7C H=65.7%
+2026-12-18 00:50:20.165 | [746318] HB: safety beat=37205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:22.081 | [748245] DHT: T=23.7C H=66.0%
+2026-12-18 00:50:22.165 | [748318] HB: safety beat=37305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:24.088 | [750245] DHT: T=23.7C H=66.2%
+2026-12-18 00:50:24.176 | [750318] HB: safety beat=37405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:26.082 | [752245] DHT: T=23.7C H=66.2%
+2026-12-18 00:50:26.168 | [752318] HB: safety beat=37505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:28.094 | [754245] DHT: T=23.7C H=66.4%
+2026-12-18 00:50:28.153 | [754318] HB: safety beat=37605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:30.137 | [756245] DHT: T=23.7C H=66.5%
+2026-12-18 00:50:30.171 | [756318] HB: safety beat=37705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:32.090 | [758245] DHT: T=23.6C H=66.3%
+2026-12-18 00:50:32.155 | [758318] HB: safety beat=37805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:34.092 | [760245] DHT: T=23.6C H=66.0%
+2026-12-18 00:50:34.158 | [760318] HB: safety beat=37905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:36.097 | [762245] DHT: T=23.6C H=65.7%
+2026-12-18 00:50:36.161 | [762318] HB: safety beat=38005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:38.099 | [764245] DHT: T=23.6C H=65.3%
+2026-12-18 00:50:38.167 | [764318] HB: safety beat=38105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:40.078 | [766245] DHT: T=23.6C H=65.1%
+2026-12-18 00:50:40.179 | [766318] HB: safety beat=38205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:42.083 | [768245] DHT: T=23.7C H=66.1%
+2026-12-18 00:50:42.163 | [768318] HB: safety beat=38305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:44.079 | [770245] DHT: T=23.7C H=66.5%
+2026-12-18 00:50:44.171 | [770318] HB: safety beat=38405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:46.087 | [772245] DHT: T=23.6C H=66.7%
+2026-12-18 00:50:46.169 | [772318] HB: safety beat=38505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:48.081 | [774245] DHT: T=23.6C H=67.0%
+2026-12-18 00:50:48.152 | [774318] HB: safety beat=38605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:50.086 | [776254] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:50:50.155 | [776318] HB: safety beat=38705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:52.092 | [778245] DHT: T=23.6C H=67.9%
+2026-12-18 00:50:52.162 | [778318] HB: safety beat=38805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:54.095 | [780245] DHT: T=23.6C H=68.1%
+2026-12-18 00:50:54.166 | [780318] HB: safety beat=38905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:56.096 | [782245] DHT: T=23.6C H=68.2%
+2026-12-18 00:50:56.161 | [782318] HB: safety beat=39005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:50:58.098 | [784245] DHT: T=23.6C H=68.4%
+2026-12-18 00:50:58.161 | [784318] HB: safety beat=39105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:00.081 | [786245] DHT: T=23.6C H=68.9%
+2026-12-18 00:51:00.223 | [786318] HB: safety beat=39205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:02.084 | [788245] DHT: T=23.6C H=68.2%
+2026-12-18 00:51:02.169 | [788318] HB: safety beat=39305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:04.083 | [790245] DHT: T=23.6C H=67.9%
+2026-12-18 00:51:04.150 | [790318] HB: safety beat=39405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:06.111 | [792245] DHT: T=23.6C H=68.3%
+2026-12-18 00:51:06.156 | [792318] HB: safety beat=39505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:08.130 | [794245] DHT: T=23.6C H=68.4%
+2026-12-18 00:51:08.197 | [794318] HB: safety beat=39605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:10.088 | [796245] DHT: T=23.6C H=68.1%
+2026-12-18 00:51:10.156 | [796318] HB: safety beat=39705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:12.094 | [798245] DHT: T=23.6C H=67.7%
+2026-12-18 00:51:12.162 | [798318] HB: safety beat=39805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:14.080 | [800245] DHT: T=23.5C H=67.8%
+2026-12-18 00:51:14.170 | [800318] HB: safety beat=39905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:16.083 | [802245] DHT: T=23.5C H=67.9%
+2026-12-18 00:51:16.154 | [802318] HB: safety beat=40005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:18.089 | [804245] DHT: T=23.5C H=67.9%
+2026-12-18 00:51:18.171 | [804318] HB: safety beat=40105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:20.099 | [806245] DHT: T=23.5C H=68.8%
+2026-12-18 00:51:20.160 | [806318] HB: safety beat=40205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:22.095 | [808255] DHT: T=11.7C H=34.4%
+2026-12-18 00:51:22.161 | [808318] HB: safety beat=40305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:24.078 | [810245] DHT: T=23.5C H=68.6%
+2026-12-18 00:51:24.170 | [810318] HB: safety beat=40405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:26.089 | [812245] DHT: T=23.5C H=68.1%
+2026-12-18 00:51:26.157 | [812318] HB: safety beat=40505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:28.093 | [814245] DHT: T=23.5C H=67.8%
+2026-12-18 00:51:28.161 | [814318] HB: safety beat=40605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:30.092 | [816245] DHT: T=23.5C H=67.3%
+2026-12-18 00:51:30.156 | [816318] HB: safety beat=40705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:32.092 | [818245] DHT: T=23.5C H=66.9%
+2026-12-18 00:51:32.165 | [818318] HB: safety beat=40805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:34.074 | [820245] DHT: T=23.5C H=66.5%
+2026-12-18 00:51:34.165 | [820318] HB: safety beat=40905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:36.077 | [822245] DHT: T=23.5C H=67.9%
+2026-12-18 00:51:36.166 | [822318] HB: safety beat=41005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:38.079 | [824245] DHT: T=23.5C H=68.4%
+2026-12-18 00:51:38.165 | [824318] HB: safety beat=41105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:40.083 | [826245] DHT: T=23.5C H=68.7%
+2026-12-18 00:51:40.185 | [826318] HB: safety beat=41205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:42.088 | [828245] DHT: T=23.4C H=69.0%
+2026-12-18 00:51:42.150 | [828318] HB: safety beat=41305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:44.087 | [830245] DHT: T=23.4C H=68.5%
+2026-12-18 00:51:44.154 | [830318] HB: safety beat=41405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:46.092 | [832245] DHT: T=23.4C H=68.0%
+2026-12-18 00:51:46.162 | [832318] HB: safety beat=41505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:48.090 | [834245] DHT: T=23.4C H=67.6%
+2026-12-18 00:51:48.170 | [834318] HB: safety beat=41605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:50.092 | [836245] DHT: T=23.4C H=67.0%
+2026-12-18 00:51:50.157 | [836318] HB: safety beat=41705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:52.117 | [838245] DHT: T=23.4C H=66.7%
+2026-12-18 00:51:52.160 | [838318] HB: safety beat=41805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:54.099 | [840256] DHT: T=-11.7C H=33.3%
+2026-12-18 00:51:54.164 | [840318] HB: safety beat=41905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:56.078 | [842245] DHT: T=23.4C H=66.3%
+2026-12-18 00:51:56.166 | [842318] HB: safety beat=42005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:51:58.081 | [844245] DHT: T=23.4C H=67.8%
+2026-12-18 00:51:58.148 | [844318] HB: safety beat=42105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:00.083 | [846245] DHT: T=23.4C H=67.7%
+2026-12-18 00:52:00.151 | [846318] HB: safety beat=42205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:02.086 | [848245] DHT: T=23.4C H=67.2%
+2026-12-18 00:52:02.156 | [848318] HB: safety beat=42305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:04.090 | [850245] DHT: T=23.3C H=66.8%
+2026-12-18 00:52:04.156 | [850318] HB: safety beat=42405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:06.079 | [852245] DHT: T=23.3C H=66.4%
+2026-12-18 00:52:06.162 | [852318] HB: safety beat=42505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:08.080 | [854245] DHT: T=23.3C H=66.2%
+2026-12-18 00:52:08.146 | [854318] HB: safety beat=42605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:10.090 | [856246] DHT: T=23.3C H=66.0%
+2026-12-18 00:52:10.149 | [856318] HB: safety beat=42705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:12.083 | [858245] DHT: T=23.3C H=65.7%
+2026-12-18 00:52:12.150 | [858318] HB: safety beat=42805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:14.095 | [860245] DHT: T=23.3C H=65.6%
+2026-12-18 00:52:14.155 | [860318] HB: safety beat=42905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:16.094 | [862245] DHT: T=23.3C H=65.3%
+2026-12-18 00:52:16.162 | [862318] HB: safety beat=43005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:18.092 | [864245] DHT: T=23.3C H=66.2%
+2026-12-18 00:52:18.163 | [864318] HB: safety beat=43105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:20.077 | [866245] DHT: T=23.3C H=67.2%
+2026-12-18 00:52:20.166 | [866318] HB: safety beat=43205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:22.080 | [868245] DHT: T=23.3C H=68.0%
+2026-12-18 00:52:22.166 | [868318] HB: safety beat=43305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:24.145 | [870245] DHT: T=23.3C H=68.2%
+2026-12-18 00:52:24.194 | [870318] HB: safety beat=43405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:26.111 | [872257] DHT: T=11.6C H=34.1%
+2026-12-18 00:52:26.148 | [872318] HB: safety beat=43505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:28.087 | [874245] DHT: T=23.3C H=67.7%
+2026-12-18 00:52:28.152 | [874318] HB: safety beat=43605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:30.085 | [876245] DHT: T=23.3C H=67.2%
+2026-12-18 00:52:30.153 | [876318] HB: safety beat=43705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:32.089 | [878245] DHT: T=23.3C H=66.8%
+2026-12-18 00:52:32.155 | [878318] HB: safety beat=43805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:34.074 | [880245] DHT: T=23.3C H=66.4%
+2026-12-18 00:52:34.159 | [880318] HB: safety beat=43905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:36.079 | [882245] DHT: T=23.2C H=66.1%
+2026-12-18 00:52:36.164 | [882318] HB: safety beat=44005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:38.075 | [884245] DHT: T=23.3C H=66.0%
+2026-12-18 00:52:38.161 | [884318] HB: safety beat=44105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:40.080 | [886245] DHT: T=23.2C H=65.7%
+2026-12-18 00:52:40.164 | [886318] HB: safety beat=44205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:42.077 | [888245] DHT: T=23.3C H=65.6%
+2026-12-18 00:52:42.165 | [888318] HB: safety beat=44305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:44.087 | [890245] DHT: T=23.3C H=65.4%
+2026-12-18 00:52:44.151 | [890318] HB: safety beat=44405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:46.086 | [892245] DHT: T=23.2C H=65.3%
+2026-12-18 00:52:46.157 | [892318] HB: safety beat=44505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:48.089 | [894245] DHT: T=23.3C H=65.1%
+2026-12-18 00:52:48.153 | [894318] HB: safety beat=44605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:50.090 | [896245] DHT: T=23.3C H=65.1%
+2026-12-18 00:52:50.155 | [896318] HB: safety beat=44705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:52.090 | [898245] DHT: T=23.2C H=65.0%
+2026-12-18 00:52:52.156 | [898318] HB: safety beat=44805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:54.077 | [900245] DHT: T=23.2C H=64.9%
+2026-12-18 00:52:54.162 | [900318] HB: safety beat=44905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:56.077 | [902245] DHT: T=23.2C H=65.4%
+2026-12-18 00:52:56.148 | [902318] HB: safety beat=45005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:52:58.102 | [904257] DHT: NaN (cam bien loi/rut day)
+2026-12-18 00:52:58.152 | [904318] HB: safety beat=45105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:00.079 | [906245] DHT: T=23.2C H=66.1%
+2026-12-18 00:53:00.153 | [906318] HB: safety beat=45205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:02.089 | [908245] DHT: T=23.2C H=66.5%
+2026-12-18 00:53:02.152 | [908318] HB: safety beat=45305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:04.086 | [910245] DHT: T=23.2C H=66.7%
+2026-12-18 00:53:04.160 | [910318] HB: safety beat=45405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:06.086 | [912245] DHT: T=23.3C H=66.8%
+2026-12-18 00:53:06.151 | [912318] HB: safety beat=45505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:08.087 | [914245] DHT: T=23.2C H=66.9%
+2026-12-18 00:53:08.155 | [914318] HB: safety beat=45605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:10.093 | [916245] DHT: T=23.2C H=66.6%
+2026-12-18 00:53:10.153 | [916318] HB: safety beat=45705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:12.074 | [918245] DHT: T=23.2C H=66.3%
+2026-12-18 00:53:12.157 | [918318] HB: safety beat=45805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:14.076 | [920245] DHT: T=23.2C H=66.0%
+2026-12-18 00:53:14.163 | [920318] HB: safety beat=45905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:16.076 | [922245] DHT: T=23.3C H=65.8%
+2026-12-18 00:53:16.164 | [922318] HB: safety beat=46005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:18.084 | [924245] DHT: T=23.2C H=65.6%
+2026-12-18 00:53:18.155 | [924318] HB: safety beat=46105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:20.091 | [926245] DHT: T=23.2C H=65.4%
+2026-12-18 00:53:20.146 | [926318] HB: safety beat=46205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:22.084 | [928245] DHT: T=23.2C H=65.3%
+2026-12-18 00:53:22.150 | [928318] HB: safety beat=46305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:24.090 | [930245] DHT: T=23.2C H=66.0%
+2026-12-18 00:53:24.159 | [930318] HB: safety beat=46405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:26.072 | [932245] DHT: T=23.2C H=66.6%
+2026-12-18 00:53:26.157 | [932318] HB: safety beat=46505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:28.072 | [934245] DHT: T=23.2C H=66.7%
+2026-12-18 00:53:28.164 | [934318] HB: safety beat=46605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:30.097 | [936257] DHT: T=-11.6C H=33.3%
+2026-12-18 00:53:30.161 | [936318] HB: safety beat=46705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:32.076 | [938245] DHT: T=23.2C H=66.7%
+2026-12-18 00:53:32.164 | [938318] HB: safety beat=46805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:34.078 | [940245] DHT: T=23.2C H=66.5%
+2026-12-18 00:53:34.145 | [940318] HB: safety beat=46905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:36.087 | [942245] DHT: T=23.3C H=66.2%
+2026-12-18 00:53:36.152 | [942318] HB: safety beat=47005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:38.089 | [944245] DHT: T=23.3C H=65.9%
+2026-12-18 00:53:38.157 | [944318] HB: safety beat=47105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:40.080 | [946245] DHT: T=23.3C H=65.7%
+2026-12-18 00:53:40.156 | [946318] HB: safety beat=47205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:42.076 | [948245] DHT: T=23.3C H=65.6%
+2026-12-18 00:53:42.162 | [948318] HB: safety beat=47305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:44.076 | [950245] DHT: T=23.3C H=65.3%
+2026-12-18 00:53:44.149 | [950318] HB: safety beat=47405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:46.078 | [952245] DHT: T=23.2C H=66.7%
+2026-12-18 00:53:46.147 | [952318] HB: safety beat=47505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:48.081 | [954245] DHT: T=23.3C H=67.0%
+2026-12-18 00:53:48.169 | [954318] HB: safety beat=47605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:50.087 | [956245] DHT: T=23.3C H=67.0%
+2026-12-18 00:53:50.151 | [956318] HB: safety beat=47705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:52.086 | [958245] DHT: T=23.3C H=66.7%
+2026-12-18 00:53:52.153 | [958318] HB: safety beat=47805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:54.073 | [960245] DHT: T=23.2C H=66.4%
+2026-12-18 00:53:54.158 | [960318] HB: safety beat=47905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:56.076 | [962245] DHT: T=23.2C H=66.1%
+2026-12-18 00:53:56.159 | [962318] HB: safety beat=48005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:53:58.073 | [964245] DHT: T=23.2C H=65.8%
+2026-12-18 00:53:58.159 | [964318] HB: safety beat=48105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:00.074 | [966245] DHT: T=23.3C H=65.6%
+2026-12-18 00:54:00.164 | [966318] HB: safety beat=48205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:02.149 | [968257] DHT: T=11.6C H=32.8%
+2026-12-18 00:54:02.161 | [968318] HB: safety beat=48305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:04.081 | [970245] DHT: T=23.2C H=65.4%
+2026-12-18 00:54:04.159 | [970318] HB: safety beat=48405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:06.088 | [972245] DHT: T=23.3C H=65.2%
+2026-12-18 00:54:06.148 | [972318] HB: safety beat=48505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:08.084 | [974245] DHT: T=23.3C H=65.1%
+2026-12-18 00:54:08.150 | [974318] HB: safety beat=48605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:10.086 | [976245] DHT: T=23.2C H=65.0%
+2026-12-18 00:54:10.157 | [976318] HB: safety beat=48705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:12.086 | [978245] DHT: T=23.3C H=65.0%
+2026-12-18 00:54:12.152 | [978318] HB: safety beat=48805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:14.078 | [980245] DHT: T=23.2C H=65.2%
+2026-12-18 00:54:14.163 | [980318] HB: safety beat=48905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:16.077 | [982245] DHT: T=23.2C H=65.2%
+2026-12-18 00:54:16.148 | [982318] HB: safety beat=49005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:18.078 | [984245] DHT: T=23.2C H=65.3%
+2026-12-18 00:54:18.145 | [984318] HB: safety beat=49105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:20.080 | [986245] DHT: T=23.2C H=65.8%
+2026-12-18 00:54:20.145 | [986318] HB: safety beat=49205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:22.088 | [988245] DHT: T=23.2C H=66.2%
+2026-12-18 00:54:22.148 | [988318] HB: safety beat=49305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:24.082 | [990245] DHT: T=23.2C H=66.4%
+2026-12-18 00:54:24.150 | [990318] HB: safety beat=49405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:26.084 | [992245] DHT: T=23.3C H=66.3%
+2026-12-18 00:54:26.157 | [992318] HB: safety beat=49505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:28.094 | [994245] DHT: T=23.2C H=66.2%
+2026-12-18 00:54:28.155 | [994318] HB: safety beat=49605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:30.086 | [996245] DHT: T=23.2C H=66.4%
+2026-12-18 00:54:30.157 | [996318] HB: safety beat=49705 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:32.158 | [998245] DHT: T=23.2C H=67.5%
+2026-12-18 00:54:32.171 | [998318] HB: safety beat=49805 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:34.093 | [1000257] DHT: T=-11.6C H=33.7%
+2026-12-18 00:54:34.164 | [1000318] HB: safety beat=49905 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:36.075 | [1002245] DHT: T=23.2C H=68.2%
+2026-12-18 00:54:36.143 | [1002318] HB: safety beat=50005 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:38.077 | [1004245] DHT: T=23.2C H=69.1%
+2026-12-18 00:54:38.144 | [1004318] HB: safety beat=50105 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:40.085 | [1006245] DHT: T=23.3C H=69.2%
+2026-12-18 00:54:40.143 | [1006318] HB: safety beat=50205 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:42.082 | [1008245] DHT: T=23.3C H=68.8%
+2026-12-18 00:54:42.147 | [1008318] HB: safety beat=50305 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:44.086 | [1010245] DHT: T=23.3C H=68.1%
+2026-12-18 00:54:44.152 | [1010318] HB: safety beat=50405 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:46.073 | [1012245] DHT: T=23.2C H=67.5%
+2026-12-18 00:54:46.154 | [1012318] HB: safety beat=50505 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:48.074 | [1014245] DHT: T=23.3C H=67.1%
+2026-12-18 00:54:48.158 | [1014318] HB: safety beat=50605 state=DUNG mqtt=UP queue=0/10 drop=0
+2026-12-18 00:54:50.074 | [1016245] DHT: T=23.2C H=66.9%
+2026-12-18 00:54:50.158 | [1016318] HB: safety beat=50705 state=DUNG mqtt=UP queue=0/10 drop=0

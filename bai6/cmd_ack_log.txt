@@ -1,0 +1,61 @@
+2026-12-18 00:39:02.103 | API_START      | cmd_id=- | http=http://127.0.0.1:8090 ack_timeout_s=5.0 cmd_valid_s=10 telemetry_db=C:\Users\23110\Documents\GitHub\Phat_Trien_Ung_Dung_IOT-Thanh_23110223-\bai5\data\greenhouse.db
+2026-12-18 00:39:02.132 | MQTT_CONNECTED | cmd_id=- | broker=localhost:1883
+2026-12-18 00:39:22.257 | DENIED_401     | cmd_id=- | cmd=OFF ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:39:22.832 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:39:30.135 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:39:30.295 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:39:30.448 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:40:09.954 | PUBLISHED      | cmd_id=45a772b12157 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529219 mid=3
+2026-12-18 00:40:10.013 | ACK_CONFIRMED  | cmd_id=45a772b12157 | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=64
+2026-12-18 00:40:14.477 | PUBLISHED      | cmd_id=85b98b819477 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529224 mid=4
+2026-12-18 00:40:14.526 | ACK_REJECTED_NODE | cmd_id=85b98b819477 | result=rejected reason="dang CHAY, khong gia han" node_state=CHAY duplicate=False rtt_ms=54
+2026-12-18 00:40:14.680 | PUBLISHED      | cmd_id=ff0e752208fc | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529224 mid=5
+2026-12-18 00:40:14.732 | ACK_REJECTED_NODE | cmd_id=ff0e752208fc | result=rejected reason="dang CHAY, khong gia han" node_state=CHAY duplicate=False rtt_ms=51
+2026-12-18 00:40:14.989 | PUBLISHED      | cmd_id=8b4d83171ee8 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529224 mid=6
+2026-12-18 00:40:15.047 | ACK_REJECTED_NODE | cmd_id=8b4d83171ee8 | result=rejected reason="dang CHAY, khong gia han" node_state=CHAY duplicate=False rtt_ms=56
+2026-12-18 00:40:16.234 | PUBLISHED      | cmd_id=2fbe278b2095 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529226 mid=7
+2026-12-18 00:40:16.279 | ACK_REJECTED_NODE | cmd_id=2fbe278b2095 | result=rejected reason="dang CHAY, khong gia han" node_state=CHAY duplicate=False rtt_ms=46
+2026-12-18 00:40:29.994 | PUBLISHED      | cmd_id=ad23ab29fe26 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529239 mid=8
+2026-12-18 00:40:30.053 | ACK_REJECTED_NODE | cmd_id=ad23ab29fe26 | result=rejected reason="dang cooldown" node_state=DUNG duplicate=False rtt_ms=59
+2026-12-18 00:40:32.440 | PUBLISHED      | cmd_id=d61e5cf6645e | cmd=OFF user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529242 mid=9
+2026-12-18 00:40:32.485 | ACK_CONFIRMED  | cmd_id=d61e5cf6645e | result=ok reason="bom dang tat" node_state=DUNG duplicate=False rtt_ms=49
+2026-12-18 00:40:34.893 | PUBLISHED      | cmd_id=7976d47acbca | cmd=OFF user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529244 mid=10
+2026-12-18 00:40:34.941 | ACK_CONFIRMED  | cmd_id=7976d47acbca | result=ok reason="bom dang tat" node_state=DUNG duplicate=False rtt_ms=52
+2026-12-18 00:40:36.277 | PUBLISHED      | cmd_id=92800ee399f8 | cmd=OFF user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529246 mid=11
+2026-12-18 00:40:36.323 | ACK_CONFIRMED  | cmd_id=92800ee399f8 | result=ok reason="bom dang tat" node_state=DUNG duplicate=False rtt_ms=50
+2026-12-18 00:40:39.696 | PUBLISHED      | cmd_id=18e51b9a9056 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529249 mid=12
+2026-12-18 00:40:39.750 | ACK_CONFIRMED  | cmd_id=18e51b9a9056 | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=54
+2026-12-18 00:41:33.014 | PUBLISHED      | cmd_id=ed5123de8155 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529303 mid=13
+2026-12-18 00:41:33.035 | ACK_CONFIRMED  | cmd_id=ed5123de8155 | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=21
+2026-12-18 00:42:31.080 | PUBLISHED      | cmd_id=b7b4fcea32ef | cmd=OFF user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529361 mid=14
+2026-12-18 00:42:31.139 | ACK_CONFIRMED  | cmd_id=b7b4fcea32ef | result=ok reason="bom dang tat" node_state=DUNG duplicate=False rtt_ms=61
+2026-12-18 00:42:35.345 | PUBLISHED      | cmd_id=4664609958f3 | cmd=STATUS user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529365 mid=15
+2026-12-18 00:42:35.400 | ACK_CONFIRMED  | cmd_id=4664609958f3 | result=ok reason="status" node_state=DUNG duplicate=False rtt_ms=55
+2026-12-18 00:45:59.486 | API_START      | cmd_id=- | http=http://127.0.0.1:8090 ack_timeout_s=5.0 cmd_valid_s=10 telemetry_db=C:\Users\23110\Documents\GitHub\Phat_Trien_Ung_Dung_IOT-Thanh_23110223-\bai5\data\greenhouse.db
+2026-12-18 00:45:59.505 | MQTT_CONNECTED | cmd_id=- | broker=localhost:1883
+2026-12-18 00:46:37.758 | PUBLISHED      | cmd_id=a380198cd705 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529607 mid=5
+2026-12-18 00:46:37.808 | ACK_CONFIRMED  | cmd_id=a380198cd705 | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=53
+2026-12-18 00:47:19.620 | PUBLISHED      | cmd_id=a4897b260115 | cmd=PWM 90 user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529649 mid=6
+2026-12-18 00:47:19.680 | ACK_CONFIRMED  | cmd_id=a4897b260115 | result=ok reason="da doi duty" node_state=DUNG duplicate=False rtt_ms=63
+2026-12-18 00:47:23.296 | PUBLISHED      | cmd_id=a29454b3af97 | cmd=PWM 60 user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529653 mid=7
+2026-12-18 00:47:23.343 | ACK_CONFIRMED  | cmd_id=a29454b3af97 | result=ok reason="da doi duty" node_state=DUNG duplicate=False rtt_ms=49
+2026-12-18 00:47:28.942 | PUBLISHED      | cmd_id=77bffee9642e | cmd=PWM 70 user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529658 mid=8
+2026-12-18 00:47:29.294 | ACK_CONFIRMED  | cmd_id=77bffee9642e | result=ok reason="da doi duty" node_state=DUNG duplicate=False rtt_ms=350
+2026-12-18 00:47:30.594 | PUBLISHED      | cmd_id=2d990825e044 | cmd=PWM 70 user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529660 mid=9
+2026-12-18 00:47:30.646 | ACK_CONFIRMED  | cmd_id=2d990825e044 | result=ok reason="da doi duty" node_state=DUNG duplicate=False rtt_ms=56
+2026-12-18 00:47:42.174 | PUBLISHED      | cmd_id=e7772eaeca28 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529672 mid=10
+2026-12-18 00:47:42.222 | ACK_CONFIRMED  | cmd_id=e7772eaeca28 | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=47
+2026-12-18 00:47:44.157 | PUBLISHED      | cmd_id=88451057c202 | cmd=OFF user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529674 mid=11
+2026-12-18 00:47:44.199 | ACK_CONFIRMED  | cmd_id=88451057c202 | result=ok reason="da tat bom" node_state=DUNG duplicate=False rtt_ms=45
+2026-12-18 00:47:46.523 | PUBLISHED      | cmd_id=500076df12a0 | cmd=OFF user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529676 mid=12
+2026-12-18 00:47:46.569 | ACK_CONFIRMED  | cmd_id=500076df12a0 | result=ok reason="bom dang tat" node_state=DUNG duplicate=False rtt_ms=49
+2026-12-18 00:47:50.527 | PUBLISHED      | cmd_id=c8dfc7278799 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529680 mid=13
+2026-12-18 00:47:50.600 | ACK_CONFIRMED  | cmd_id=c8dfc7278799 | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=76
+2026-12-18 00:48:09.456 | PUBLISHED      | cmd_id=4a3dbde12512 | cmd=OFF user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529699 mid=14
+2026-12-18 00:48:09.506 | ACK_CONFIRMED  | cmd_id=4a3dbde12512 | result=ok reason="bom dang tat" node_state=DUNG duplicate=False rtt_ms=50
+2026-12-18 00:48:09.986 | PUBLISHED      | cmd_id=880c76ea0b3d | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529699 mid=15
+2026-12-18 00:48:10.046 | ACK_CONFIRMED  | cmd_id=880c76ea0b3d | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=62
+2026-12-18 00:48:42.786 | PUBLISHED      | cmd_id=8b7628938f32 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797529732 mid=16
+2026-12-18 00:48:42.855 | ACK_REJECTED_NODE | cmd_id=8b7628938f32 | result=rejected reason="cam bien khong hop le" node_state=DUNG duplicate=False rtt_ms=69
+2026-12-18 00:49:34.240 | DENIED_403     | cmd_id=- | cmd=ON user=chi_xem role=viewer ip=127.0.0.1 reason="vai tro khong duoc dieu khien" published=NO
+2026-12-18 00:49:39.978 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO

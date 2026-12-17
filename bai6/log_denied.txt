@@ -1,0 +1,7 @@
+﻿2026-12-18 00:39:22.257 | DENIED_401     | cmd_id=- | cmd=OFF ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:39:22.832 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:39:30.135 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:39:30.295 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:39:30.448 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
+2026-12-18 00:49:34.240 | DENIED_403     | cmd_id=- | cmd=ON user=chi_xem role=viewer ip=127.0.0.1 reason="vai tro khong duoc dieu khien" published=NO
+2026-12-18 00:49:39.978 | DENIED_401     | cmd_id=- | cmd=ON ip=127.0.0.1 reason="token sai/thieu" published=NO
