@@ -1,0 +1,54 @@
+# Bài 7 — Log thử chuyển TỰ ĐỘNG / THỦ CÔNG và tranh chấp nguồn lệnh (mô hình thật, 2026-12-18)
+# Nguồn: decision_log.txt + cmd_ack_log.txt. Thủ công ghi đè OVERRIDE_S=60 s.
+
+## 1. Khởi động ở THỦ CÔNG, chuyển sang TỰ ĐỘNG
+2026-12-18 [01:30:49] KHỞI ĐỘNG  | chế độ THỦ CÔNG; luật: BẬT khi 3 mẫu liên tiếp > 25.0°C; DỪNG khi 3 mẫu < 24.5°C (trễ 0.5°C) hoặc chạy 10s hoặc dữ liệu null/cũ > 10s; nghỉ tối thiểu 30s giữa 2 lần; thủ công ghi đè 60s
+2026-12-18 [01:30:50] KHÔNG CHẠY  | chế độ THỦ CÔNG -> luật tạm dừng
+2026-12-18 [01:31:18] CHẾ ĐỘ     | van_hanh đổi MANUAL -> AUTO (node=DUNG) — luật bắt đầu theo dõi; chỉ bật khi thấy dữ liệu MỚI đủ điều kiện. Đổi chế độ KHÔNG gửi gì xuống node -> khóa LỖI (nếu có) vẫn giữ
+
+## 2. Đang TỰ ĐỘNG, người vận hành gửi lệnh tay -> THỦ CÔNG GHI ĐÈ, luật tạm dừng
+2026-12-18 [01:35:21] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=40.5°C (3 mẫu: [40.5, 40.8, 41.0]), valid=true, tuổi dữ liệu=1.4s, node=DUNG
+2026-12-18 [01:35:24] GHI ĐÈ     | van_hanh gửi ON trong chế độ TỰ ĐỘNG -> luật tạm dừng 60s, lệnh thủ công được thực hiện (qua FSM node như mọi lệnh)
+2026-12-18 [01:35:24] KHÔNG CHẠY  | thủ công đang ghi đè (còn 59s) -> luật tạm dừng
+2026-12-18 [01:35:49] GHI ĐÈ     | van_hanh gửi OFF trong chế độ TỰ ĐỘNG -> luật tạm dừng 60s, lệnh thủ công được thực hiện (qua FSM node như mọi lệnh)
+# cmd_ack_log:
+2026-12-18 01:35:24.101 | MODE           | cmd_id=- | what=manual_override user=van_hanh cmd=ON seconds=60.0
+2026-12-18 01:35:24.106 | PUBLISHED      | cmd_id=e6c48f5204e0 | cmd=ON user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797532534 mid=14
+2026-12-18 01:35:24.154 | ACK_REJECTED_NODE | cmd_id=e6c48f5204e0 | result=rejected reason="dang cooldown" node_state=DUNG duplicate=False rtt_ms=47
+2026-12-18 01:35:49.417 | MODE           | cmd_id=- | what=manual_override user=van_hanh cmd=OFF seconds=60.0
+2026-12-18 01:35:49.422 | PUBLISHED      | cmd_id=be95e19e97e2 | cmd=OFF user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797532559 mid=15
+2026-12-18 01:35:49.550 | ACK_CONFIRMED  | cmd_id=be95e19e97e2 | result=ok reason="bom dang tat" node_state=DUNG duplicate=False rtt_ms=128
+# Nhận xét: lệnh ON thủ công cũng đi qua FSM node và bị TỪ CHỐI vì cooldown (01:35:24) — ưu tiên thủ công
+# không cho phép vượt an toàn. Từ 01:35:24 đến 01:36:08 nhiệt độ 40.0 -> 35.0°C (> 25°C) nhưng luật KHÔNG gửi
+# lệnh nào (cmd_ack_log không có PUBLISHED user=luat_tu_dong) -> không có hai nguồn tranh chấp.
+
+## 3. Chuyển THỦ CÔNG trong lúc LUẬT ĐANG CHẠY BƠM -> luật tắt bơm nó đã bật
+2026-12-18 [01:36:08] CHẾ ĐỘ     | van_hanh đổi AUTO -> MANUAL (node=DUNG) — luật ngừng gửi lệnh; nếu luật đang chạy bơm, luật gửi TẮT ở vòng kế tiếp
+2026-12-18 [01:36:08] KHÔNG CHẠY  | chế độ THỦ CÔNG -> luật tạm dừng
+2026-12-18 [01:36:30] CHẾ ĐỘ     | van_hanh đổi MANUAL -> AUTO (node=DUNG) — luật bắt đầu theo dõi; chỉ bật khi thấy dữ liệu MỚI đủ điều kiện. Đổi chế độ KHÔNG gửi gì xuống node -> khóa LỖI (nếu có) vẫn giữ
+2026-12-18 [01:36:31] KÍCH HOẠT  | temp [33.0, 33.2, 33.4] > 25.0°C (3 mẫu), valid=true, dữ liệu 0.6s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=1f272ec4d472
+2026-12-18 [01:36:31] ACK OK     | cmd_id=1f272ec4d472 BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+2026-12-18 [01:36:32] CHẾ ĐỘ     | van_hanh đổi AUTO -> MANUAL (node=CHAY) — luật ngừng gửi lệnh; nếu luật đang chạy bơm, luật gửi TẮT ở vòng kế tiếp
+2026-12-18 [01:36:33] DỪNG       | chuyển sang THỦ CÔNG -> luật tắt bơm mà nó đã bật | temp=32.9°C (3 mẫu: [32.9, 33.0, 33.2]), valid=true, tuổi dữ liệu=0.6s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=fa979d303dc7
+2026-12-18 [01:36:33] KHÔNG CHẠY  | chế độ THỦ CÔNG -> luật tạm dừng
+2026-12-18 [01:36:33] ACK OK     | cmd_id=fa979d303dc7 TẮT đã được node xác nhận
+2026-12-18 [01:36:34] KHÔNG CHẠY  | chế độ THỦ CÔNG -> luật tạm dừng
+# cmd_ack_log:
+2026-12-18 01:36:08.492 | MODE           | cmd_id=- | what=switch user=van_hanh old=AUTO new=MANUAL node_state=DUNG
+2026-12-18 01:36:30.316 | MODE           | cmd_id=- | what=switch user=van_hanh old=MANUAL new=AUTO node_state=DUNG
+2026-12-18 01:36:31.002 | PUBLISHED      | cmd_id=1f272ec4d472 | cmd=ON user=luat_tu_dong topic=nhom01/node01/cmd qos=1 retain=False exp=1797532600 mid=16
+2026-12-18 01:36:31.037 | ACK_CONFIRMED  | cmd_id=1f272ec4d472 | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=38
+2026-12-18 01:36:32.428 | MODE           | cmd_id=- | what=switch user=van_hanh old=AUTO new=MANUAL node_state=CHAY
+2026-12-18 01:36:33.012 | PUBLISHED      | cmd_id=fa979d303dc7 | cmd=OFF user=luat_tu_dong topic=nhom01/node01/cmd qos=1 retain=False exp=1797532603 mid=17
+2026-12-18 01:36:33.067 | ACK_CONFIRMED  | cmd_id=fa979d303dc7 | result=ok reason="da tat bom" node_state=DUNG duplicate=False rtt_ms=54
+# node_log:
+2026-12-18 01:36:31.040 | [251163] CMD: ON id=1f272ec4d472
+2026-12-18 01:36:31.042 | [251163] -> CHAY (duty=90%, toi da 20 s)
+2026-12-18 01:36:31.043 | [251163] ACK 1f272ec4d472: ok (da bat bom)
+2026-12-18 01:36:33.074 | [253183] CMD: OFF id=fa979d303dc7
+2026-12-18 01:36:33.075 | [253183] -> DUNG (lenh OFF)
+2026-12-18 01:36:33.075 | [253183] ACK fa979d303dc7: ok (da tat bom)
+
+## 4. (CHƯA THỬ — BỔ SUNG SAU) Hết 60 s ghi đè -> tự quay lại TỰ ĐỘNG
+# Kỳ vọng: 'CHẾ ĐỘ | hết thủ công ghi đè -> quay lại TỰ ĐỘNG; luật phải thấy dữ liệu MỚI đủ điều kiện mới bật'
+# rồi 'KÍCH HOẠT' nếu nhiệt độ vẫn > 25°C. -> dán log thật vào đây sau khi chạy.

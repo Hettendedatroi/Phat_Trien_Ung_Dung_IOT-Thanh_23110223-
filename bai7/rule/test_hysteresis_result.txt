@@ -1,0 +1,67 @@
+# Thử dao động quanh ngưỡng — DỮ LIỆU GIẢ LẬP (không phải số đo thật)
+# Node giả: FSM Bài 3 (tối đa 20 s, cooldown 5 s), ack ngay. Luật = đúng code rule_engine.py.
+# Ngưỡng T_ON = 32.0 °C, mô phỏng 600 s, telemetry 2 s/mẫu, luật chạy mỗi 1 s.
+
+## Kịch bản 1 — DAO ĐỘNG quanh ngưỡng: ngẫu nhiên 31.9/32.0/32.1 °C (seed=7), 96/301 mẫu > 32.0
+A. Ngây thơ: >32 bật, <32 tắt                | lệnh ON= 88 | lệnh OFF= 43 | bơm bật thật= 44 | đổi trạng thái bơm= 88 | khoảng cách ngắn nhất giữa 2 lần đổi=  1.0s
+B. + dải trễ 0.5°C                           | lệnh ON= 41 | lệnh OFF=  0 | bơm bật thật= 21 | đổi trạng thái bơm= 41 | khoảng cách ngắn nhất giữa 2 lần đổi=  5.0s
+C. + 3 mẫu liên tiếp + chạy tối đa 10 s      | lệnh ON=  5 | lệnh OFF=  5 | bơm bật thật=  5 | đổi trạng thái bơm= 10 | khoảng cách ngắn nhất giữa 2 lần đổi= 10.0s
+D. + nghỉ tối thiểu 30 s (THAM SỐ CHỌN)      | lệnh ON=  5 | lệnh OFF=  5 | bơm bật thật=  5 | đổi trạng thái bơm= 10 | khoảng cách ngắn nhất giữa 2 lần đổi= 10.0s
+
+## Kịch bản 2 — NÓNG THẬT kéo dài: 32.6 °C suốt 600 s (luôn trên ngưỡng, không bao giờ mát xuống)
+C. + 3 mẫu liên tiếp + chạy tối đa 10 s      | lệnh ON= 46 | lệnh OFF= 23 | bơm bật thật= 23 | đổi trạng thái bơm= 46 | khoảng cách ngắn nhất giữa 2 lần đổi= 10.0s
+D. + nghỉ tối thiểu 30 s (THAM SỐ CHỌN)      | lệnh ON= 15 | lệnh OFF= 15 | bơm bật thật= 15 | đổi trạng thái bơm= 30 | khoảng cách ngắn nhất giữa 2 lần đổi= 10.0s
+
+# KB1-A (ngây thơ) — 12 dòng log đầu:
+[t=   0.0s] KHÔNG CHẠY  | chưa đủ 1 mẫu liên tiếp > 32.0°C | temp=32.0°C (3 mẫu: [32.0]), valid=true, tuổi dữ liệu=0.0s, node=DUNG
+[t=   6.0s] KÍCH HOẠT  | temp [32.1] > 32.0°C (1 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim000
+[t=   6.0s] ACK OK     | cmd_id=sim000 BẬT đã được node xác nhận -> luật đang chạy (tối đa 1e+09s)
+[t=   8.0s] DỪNG       | 1 mẫu < T_OFF=32.0°C (đã mát) | temp=31.9°C (3 mẫu: [31.9]), valid=true, tuổi dữ liệu=0.0s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=sim001
+[t=   8.0s] ACK OK     | cmd_id=sim001 TẮT đã được node xác nhận
+[t=   9.0s] KHÔNG CHẠY  | chưa đủ 1 mẫu liên tiếp > 32.0°C | temp=31.9°C (3 mẫu: [31.9]), valid=true, tuổi dữ liệu=1.0s, node=DUNG
+[t=  12.0s] KÍCH HOẠT  | temp [32.1] > 32.0°C (1 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim002
+[t=  12.0s] BỊ CHẶN    | cmd_id=sim002 node từ chối: dang cooldown -> luật KHÔNG vượt qua, thử lại sau 0s
+[t=  13.0s] KÍCH HOẠT  | temp [32.1] > 32.0°C (1 mẫu), valid=true, dữ liệu 1.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim003
+[t=  13.0s] ACK OK     | cmd_id=sim003 BẬT đã được node xác nhận -> luật đang chạy (tối đa 1e+09s)
+[t=  14.0s] DỪNG       | 1 mẫu < T_OFF=32.0°C (đã mát) | temp=31.9°C (3 mẫu: [31.9]), valid=true, tuổi dữ liệu=0.0s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=sim004
+[t=  14.0s] ACK OK     | cmd_id=sim004 TẮT đã được node xác nhận
+
+# KB1-D (tham số chọn) — 14 dòng log đầu:
+[t=   0.0s] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 32.0°C | temp=32.0°C (3 mẫu: [32.0]), valid=true, tuổi dữ liệu=0.0s, node=DUNG
+[t=  56.0s] KÍCH HOẠT  | temp [32.1, 32.1, 32.1] > 32.0°C (3 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim000
+[t=  56.0s] ACK OK     | cmd_id=sim000 BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+[t=  66.0s] DỪNG       | đã chạy 10.0s >= 10s (giới hạn luật) | temp=31.9°C (3 mẫu: [31.9, 32.0, 32.1]), valid=true, tuổi dữ liệu=0.0s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=sim001
+[t=  66.0s] ACK OK     | cmd_id=sim001 TẮT đã được node xác nhận
+[t=  67.0s] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=31.9°C (3 mẫu: [31.9, 32.0, 32.1]), valid=true, tuổi dữ liệu=1.0s, node=DUNG
+[t=  96.0s] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 32.0°C | temp=31.9°C (3 mẫu: [31.9, 31.9, 32.1]), valid=true, tuổi dữ liệu=0.0s, node=DUNG
+[t= 102.0s] KÍCH HOẠT  | temp [32.1, 32.1, 32.1] > 32.0°C (3 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim002
+[t= 102.0s] ACK OK     | cmd_id=sim002 BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+[t= 112.0s] DỪNG       | đã chạy 10.0s >= 10s (giới hạn luật) | temp=32.1°C (3 mẫu: [32.1, 32.1, 31.9]), valid=true, tuổi dữ liệu=0.0s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=sim003
+[t= 112.0s] ACK OK     | cmd_id=sim003 TẮT đã được node xác nhận
+[t= 113.0s] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=32.1°C (3 mẫu: [32.1, 32.1, 31.9]), valid=true, tuổi dữ liệu=1.0s, node=DUNG
+[t= 142.0s] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 32.0°C | temp=32.0°C (3 mẫu: [32.0, 32.0, 32.0]), valid=true, tuổi dữ liệu=0.0s, node=DUNG
+[t= 242.0s] KÍCH HOẠT  | temp [32.1, 32.1, 32.1] > 32.0°C (3 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim004
+
+# KB2-C (không nghỉ tối thiểu) — 10 dòng log đầu:
+[t=   0.0s] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 32.0°C | temp=32.6°C (3 mẫu: [32.6]), valid=true, tuổi dữ liệu=0.0s, node=DUNG
+[t=   4.0s] KÍCH HOẠT  | temp [32.6, 32.6, 32.6] > 32.0°C (3 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim000
+[t=   4.0s] ACK OK     | cmd_id=sim000 BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+[t=  14.0s] DỪNG       | đã chạy 10.0s >= 10s (giới hạn luật) | temp=32.6°C (3 mẫu: [32.6, 32.6, 32.6]), valid=true, tuổi dữ liệu=0.0s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=sim001
+[t=  14.0s] ACK OK     | cmd_id=sim001 TẮT đã được node xác nhận
+[t=  15.0s] KÍCH HOẠT  | temp [32.6, 32.6, 32.6] > 32.0°C (3 mẫu), valid=true, dữ liệu 1.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim002
+[t=  15.0s] BỊ CHẶN    | cmd_id=sim002 node từ chối: dang cooldown -> luật KHÔNG vượt qua, thử lại sau 15s
+[t=  30.0s] KÍCH HOẠT  | temp [32.6, 32.6, 32.6] > 32.0°C (3 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim003
+[t=  30.0s] ACK OK     | cmd_id=sim003 BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+[t=  40.0s] DỪNG       | đã chạy 10.0s >= 10s (giới hạn luật) | temp=32.6°C (3 mẫu: [32.6, 32.6, 32.6]), valid=true, tuổi dữ liệu=0.0s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=sim004
+
+# KB2-D (tham số chọn) — 10 dòng log đầu:
+[t=   0.0s] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 32.0°C | temp=32.6°C (3 mẫu: [32.6]), valid=true, tuổi dữ liệu=0.0s, node=DUNG
+[t=   4.0s] KÍCH HOẠT  | temp [32.6, 32.6, 32.6] > 32.0°C (3 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim000
+[t=   4.0s] ACK OK     | cmd_id=sim000 BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+[t=  14.0s] DỪNG       | đã chạy 10.0s >= 10s (giới hạn luật) | temp=32.6°C (3 mẫu: [32.6, 32.6, 32.6]), valid=true, tuổi dữ liệu=0.0s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=sim001
+[t=  14.0s] ACK OK     | cmd_id=sim001 TẮT đã được node xác nhận
+[t=  15.0s] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=32.6°C (3 mẫu: [32.6, 32.6, 32.6]), valid=true, tuổi dữ liệu=1.0s, node=DUNG
+[t=  44.0s] KÍCH HOẠT  | temp [32.6, 32.6, 32.6] > 32.0°C (3 mẫu), valid=true, dữ liệu 0.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=sim002
+[t=  44.0s] ACK OK     | cmd_id=sim002 BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+[t=  54.0s] DỪNG       | đã chạy 10.0s >= 10s (giới hạn luật) | temp=32.6°C (3 mẫu: [32.6, 32.6, 32.6]), valid=true, tuổi dữ liệu=0.0s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=sim003
+[t=  54.0s] ACK OK     | cmd_id=sim003 TẮT đã được node xác nhận

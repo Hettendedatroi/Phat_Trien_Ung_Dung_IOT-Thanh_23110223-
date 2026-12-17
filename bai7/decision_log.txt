@@ -1,0 +1,44 @@
+2026-12-18 [01:30:49] KHỞI ĐỘNG  | chế độ THỦ CÔNG; luật: BẬT khi 3 mẫu liên tiếp > 25.0°C; DỪNG khi 3 mẫu < 24.5°C (trễ 0.5°C) hoặc chạy 10s hoặc dữ liệu null/cũ > 10s; nghỉ tối thiểu 30s giữa 2 lần; thủ công ghi đè 60s
+2026-12-18 [01:30:50] KHÔNG CHẠY  | chế độ THỦ CÔNG -> luật tạm dừng
+2026-12-18 [01:31:17] CHẾ ĐỘ     | van_hanh đổi MANUAL -> MANUAL (node=DUNG) — luật ngừng gửi lệnh; nếu luật đang chạy bơm, luật gửi TẮT ở vòng kế tiếp
+2026-12-18 [01:31:18] CHẾ ĐỘ     | van_hanh đổi MANUAL -> AUTO (node=DUNG) — luật bắt đầu theo dõi; chỉ bật khi thấy dữ liệu MỚI đủ điều kiện. Đổi chế độ KHÔNG gửi gì xuống node -> khóa LỖI (nếu có) vẫn giữ
+2026-12-18 [01:31:19] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 25.0°C | temp=22.0°C (3 mẫu: [22.0, 22.0, 22.0]), valid=true, tuổi dữ liệu=0.8s, node=DUNG
+2026-12-18 [01:31:47] KHÔNG CHẠY  | mẫu mới nhất không hợp lệ (quality=missing, temp=null) -> không bật | temp=null (3 mẫu: [None, 22.1, 22.1]), valid=false, tuổi dữ liệu=0.3s, node=DUNG
+2026-12-18 [01:32:04] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 25.0°C | temp=22.3°C (3 mẫu: [22.3, None, None]), valid=true, tuổi dữ liệu=0.3s, node=DUNG
+2026-12-18 [01:32:18] CHẾ ĐỘ     | van_hanh đổi AUTO -> AUTO (node=?) — luật bắt đầu theo dõi; chỉ bật khi thấy dữ liệu MỚI đủ điều kiện. Đổi chế độ KHÔNG gửi gì xuống node -> khóa LỖI (nếu có) vẫn giữ
+2026-12-18 [01:32:24] KHÔNG CHẠY  | dữ liệu cũ 10s > 10s -> không bật | temp=22.4°C (3 mẫu: [22.4, 22.4, 22.4]), valid=true, tuổi dữ liệu=10.3s, node=DUNG
+2026-12-18 [01:32:34] KHÔNG CHẠY  | dữ liệu cũ 20s > 10s -> không bật | temp=22.4°C (3 mẫu: [22.4, 22.4, 22.4]), valid=true, tuổi dữ liệu=20.4s, node=DUNG
+2026-12-18 [01:32:44] KHÔNG CHẠY  | dữ liệu cũ 30s > 10s -> không bật | temp=22.4°C (3 mẫu: [22.4, 22.4, 22.4]), valid=true, tuổi dữ liệu=30.4s, node=DUNG
+2026-12-18 [01:32:53] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 25.0°C | temp=23.0°C (3 mẫu: [23.0, 22.4, 22.4]), valid=true, tuổi dữ liệu=0.9s, node=DUNG
+2026-12-18 [01:33:09] KÍCH HOẠT  | temp [26.1, 25.9, 25.3] > 25.0°C (3 mẫu), valid=true, dữ liệu 1.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=3963e07f048a
+2026-12-18 [01:33:09] ACK OK     | cmd_id=3963e07f048a BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+2026-12-18 [01:33:20] DỪNG       | đã chạy 11.0s >= 10s (giới hạn luật) | temp=27.1°C (3 mẫu: [27.1, 27.0, 26.8]), valid=true, tuổi dữ liệu=1.9s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=40d403abe802
+2026-12-18 [01:33:20] ACK OK     | cmd_id=40d403abe802 TẮT đã được node xác nhận
+2026-12-18 [01:33:21] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=27.1°C (3 mẫu: [27.1, 27.1, 27.0]), valid=true, tuổi dữ liệu=1.0s, node=DUNG
+2026-12-18 [01:33:50] KÍCH HOẠT  | temp [25.4, 25.3, 25.4] > 25.0°C (3 mẫu), valid=true, dữ liệu 0.1s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=85de9b7df7ff
+2026-12-18 [01:33:50] ACK OK     | cmd_id=85de9b7df7ff BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+2026-12-18 [01:33:58] NODE DỪNG  | FSM node đã ở LOI sau 8.0s (node tự dừng/khóa) -> luật kết thúc lần chạy, không gửi lệnh | temp=26.9°C (3 mẫu: [26.9, 26.5, 26.0]), valid=true, tuổi dữ liệu=0.2s, node=LOI
+2026-12-18 [01:33:59] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=26.9°C (3 mẫu: [26.9, 26.5, 26.0]), valid=true, tuổi dữ liệu=1.2s, node=LOI
+2026-12-18 [01:34:28] KÍCH HOẠT  | temp [38.1, 37.1, 36.0] > 25.0°C (3 mẫu), valid=true, dữ liệu 0.3s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=67546c03873a
+2026-12-18 [01:34:28] ACK OK     | cmd_id=67546c03873a BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+2026-12-18 [01:34:39] DỪNG       | đã chạy 11.0s >= 10s (giới hạn luật) | temp=42.1°C (3 mẫu: [42.1, 41.6, 40.9]), valid=true, tuổi dữ liệu=1.3s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=8dea9489b4ab
+2026-12-18 [01:34:39] ACK OK     | cmd_id=8dea9489b4ab TẮT đã được node xác nhận
+2026-12-18 [01:34:40] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=42.5°C (3 mẫu: [42.5, 42.1, 41.6]), valid=true, tuổi dữ liệu=0.3s, node=DUNG
+2026-12-18 [01:35:09] KÍCH HOẠT  | temp [42.1, 42.3, 42.5] > 25.0°C (3 mẫu), valid=true, dữ liệu 1.4s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=456ebd20ec4f
+2026-12-18 [01:35:09] ACK OK     | cmd_id=456ebd20ec4f BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+2026-12-18 [01:35:20] DỪNG       | đã chạy 11.0s >= 10s (giới hạn luật) | temp=40.5°C (3 mẫu: [40.5, 40.8, 41.0]), valid=true, tuổi dữ liệu=0.4s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=4b7889aa74ec
+2026-12-18 [01:35:20] ACK OK     | cmd_id=4b7889aa74ec TẮT đã được node xác nhận
+2026-12-18 [01:35:21] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=40.5°C (3 mẫu: [40.5, 40.8, 41.0]), valid=true, tuổi dữ liệu=1.4s, node=DUNG
+2026-12-18 [01:35:24] GHI ĐÈ     | van_hanh gửi ON trong chế độ TỰ ĐỘNG -> luật tạm dừng 60s, lệnh thủ công được thực hiện (qua FSM node như mọi lệnh)
+2026-12-18 [01:35:24] KHÔNG CHẠY  | thủ công đang ghi đè (còn 59s) -> luật tạm dừng
+2026-12-18 [01:35:49] GHI ĐÈ     | van_hanh gửi OFF trong chế độ TỰ ĐỘNG -> luật tạm dừng 60s, lệnh thủ công được thực hiện (qua FSM node như mọi lệnh)
+2026-12-18 [01:36:08] CHẾ ĐỘ     | van_hanh đổi AUTO -> MANUAL (node=DUNG) — luật ngừng gửi lệnh; nếu luật đang chạy bơm, luật gửi TẮT ở vòng kế tiếp
+2026-12-18 [01:36:08] KHÔNG CHẠY  | chế độ THỦ CÔNG -> luật tạm dừng
+2026-12-18 [01:36:30] CHẾ ĐỘ     | van_hanh đổi MANUAL -> AUTO (node=DUNG) — luật bắt đầu theo dõi; chỉ bật khi thấy dữ liệu MỚI đủ điều kiện. Đổi chế độ KHÔNG gửi gì xuống node -> khóa LỖI (nếu có) vẫn giữ
+2026-12-18 [01:36:31] KÍCH HOẠT  | temp [33.0, 33.2, 33.4] > 25.0°C (3 mẫu), valid=true, dữ liệu 0.6s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=1f272ec4d472
+2026-12-18 [01:36:31] ACK OK     | cmd_id=1f272ec4d472 BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+2026-12-18 [01:36:32] CHẾ ĐỘ     | van_hanh đổi AUTO -> MANUAL (node=CHAY) — luật ngừng gửi lệnh; nếu luật đang chạy bơm, luật gửi TẮT ở vòng kế tiếp
+2026-12-18 [01:36:33] DỪNG       | chuyển sang THỦ CÔNG -> luật tắt bơm mà nó đã bật | temp=32.9°C (3 mẫu: [32.9, 33.0, 33.2]), valid=true, tuổi dữ liệu=0.6s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=fa979d303dc7
+2026-12-18 [01:36:33] KHÔNG CHẠY  | chế độ THỦ CÔNG -> luật tạm dừng
+2026-12-18 [01:36:33] ACK OK     | cmd_id=fa979d303dc7 TẮT đã được node xác nhận
+2026-12-18 [01:36:34] KHÔNG CHẠY  | chế độ THỦ CÔNG -> luật tạm dừng

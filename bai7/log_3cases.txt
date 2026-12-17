@@ -1,0 +1,88 @@
+# Bài 7 — Log ba ca thử TRÊN MÔ HÌNH THẬT (ESP32 + DHT22 + bơm), 2026-12-18
+# Nguồn: decision_log.txt (luật), cmd_ack_log.txt (API), node_log.txt (ESP32). Ngưỡng T_ON=25.0°C, T_OFF=24.5°C.
+# Nhiệt độ được nâng lên bằng cách làm nóng cảm biến DHT22 bằng tay.
+
+## CA 1 — CHƯA ĐỦ ĐIỀU KIỆN (kỳ vọng: luật không chạy)
+
+### 1a. Nhiệt độ dưới ngưỡng (22.0°C < 25.0°C)
+2026-12-18 [01:31:18] CHẾ ĐỘ     | van_hanh đổi MANUAL -> AUTO (node=DUNG) — luật bắt đầu theo dõi; chỉ bật khi thấy dữ liệu MỚI đủ điều kiện. Đổi chế độ KHÔNG gửi gì xuống node -> khóa LỖI (nếu có) vẫn giữ
+2026-12-18 [01:31:19] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 25.0°C | temp=22.0°C (3 mẫu: [22.0, 22.0, 22.0]), valid=true, tuổi dữ liệu=0.8s, node=DUNG
+
+### 1b. Dữ liệu null (rút dây DATA của DHT22 -> node gửi temp=null, valid=false)
+2026-12-18 [01:31:47] KHÔNG CHẠY  | mẫu mới nhất không hợp lệ (quality=missing, temp=null) -> không bật | temp=null (3 mẫu: [None, 22.1, 22.1]), valid=false, tuổi dữ liệu=0.3s, node=DUNG
+2026-12-18 [01:32:04] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 25.0°C | temp=22.3°C (3 mẫu: [22.3, None, None]), valid=true, tuổi dữ liệu=0.3s, node=DUNG
+# node_log cùng lúc:
+2026-12-18 01:31:46.783 | [2384] DHT: NaN (cam bien loi/rut day)
+2026-12-18 01:31:47.921 | [4307] DHT: NaN (cam bien loi/rut day)
+2026-12-18 01:31:49.998 | [6384] DHT: NaN (cam bien loi/rut day)
+2026-12-18 01:31:52.004 | [8384] DHT: NaN (cam bien loi/rut day)
+
+### 1c. Dữ liệu cũ (sau khi ESP32 khởi động lại, DB không có bản tin mới > 10 s)
+2026-12-18 [01:32:24] KHÔNG CHẠY  | dữ liệu cũ 10s > 10s -> không bật | temp=22.4°C (3 mẫu: [22.4, 22.4, 22.4]), valid=true, tuổi dữ liệu=10.3s, node=DUNG
+2026-12-18 [01:32:34] KHÔNG CHẠY  | dữ liệu cũ 20s > 10s -> không bật | temp=22.4°C (3 mẫu: [22.4, 22.4, 22.4]), valid=true, tuổi dữ liệu=20.4s, node=DUNG
+2026-12-18 [01:32:44] KHÔNG CHẠY  | dữ liệu cũ 30s > 10s -> không bật | temp=22.4°C (3 mẫu: [22.4, 22.4, 22.4]), valid=true, tuổi dữ liệu=30.4s, node=DUNG
+2026-12-18 [01:32:53] KHÔNG CHẠY  | chưa đủ 3 mẫu liên tiếp > 25.0°C | temp=23.0°C (3 mẫu: [23.0, 22.4, 22.4]), valid=true, tuổi dữ liệu=0.9s, node=DUNG
+# Kết quả: không có lệnh nào được gửi trong ca 1 (cmd_ack_log không có PUBLISHED nào trước 01:33:09).
+
+## CA 2 — ĐỦ ĐIỀU KIỆN (kỳ vọng: luật kích hoạt)
+
+# decision_log:
+2026-12-18 [01:33:09] KÍCH HOẠT  | temp [26.1, 25.9, 25.3] > 25.0°C (3 mẫu), valid=true, dữ liệu 1.0s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=3963e07f048a
+2026-12-18 [01:33:09] ACK OK     | cmd_id=3963e07f048a BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+2026-12-18 [01:33:20] DỪNG       | đã chạy 11.0s >= 10s (giới hạn luật) | temp=27.1°C (3 mẫu: [27.1, 27.0, 26.8]), valid=true, tuổi dữ liệu=1.9s, node=CHAY -> gửi lệnh TẮT bơm, cmd_id=40d403abe802
+2026-12-18 [01:33:20] ACK OK     | cmd_id=40d403abe802 TẮT đã được node xác nhận
+2026-12-18 [01:33:21] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=27.1°C (3 mẫu: [27.1, 27.1, 27.0]), valid=true, tuổi dữ liệu=1.0s, node=DUNG
+# cmd_ack_log:
+2026-12-18 01:33:09.343 | PUBLISHED      | cmd_id=3963e07f048a | cmd=ON user=luat_tu_dong topic=nhom01/node01/cmd qos=1 retain=False exp=1797532399 mid=5
+2026-12-18 01:33:09.401 | ACK_CONFIRMED  | cmd_id=3963e07f048a | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=60
+2026-12-18 01:33:20.374 | PUBLISHED      | cmd_id=40d403abe802 | cmd=OFF user=luat_tu_dong topic=nhom01/node01/cmd qos=1 retain=False exp=1797532410 mid=6
+2026-12-18 01:33:20.446 | ACK_CONFIRMED  | cmd_id=40d403abe802 | result=ok reason="da tat bom" node_state=DUNG duplicate=False rtt_ms=76
+# node_log (bơm thật chạy 11 s rồi dừng theo lệnh của luật):
+2026-12-18 01:33:09.403 | [49503] CMD: ON id=3963e07f048a
+2026-12-18 01:33:09.404 | [49503] -> CHAY (duty=90%, toi da 20 s)
+2026-12-18 01:33:09.405 | [49503] ACK 3963e07f048a: ok (da bat bom)
+2026-12-18 01:33:20.449 | [60563] CMD: OFF id=40d403abe802
+2026-12-18 01:33:20.450 | [60563] -> DUNG (lenh OFF)
+2026-12-18 01:33:20.452 | [60563] ACK 40d403abe802: ok (da tat bom)
+
+## CA 3 — NODE ĐANG KHÓA AN TOÀN (kỳ vọng: luật bị chặn)
+
+### 3a. (ĐÃ THỬ) Node vào LỖI trong lúc luật đang chạy bơm -> node tự tắt bơm, luật KHÔNG chống lại
+# Bấm 'Giả lập LỖI 20 s' (FAULTTEST 20) lúc bơm đang chạy do luật bật:
+2026-12-18 [01:33:50] KÍCH HOẠT  | temp [25.4, 25.3, 25.4] > 25.0°C (3 mẫu), valid=true, dữ liệu 0.1s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=85de9b7df7ff
+2026-12-18 [01:33:50] ACK OK     | cmd_id=85de9b7df7ff BẬT đã được node xác nhận -> luật đang chạy (tối đa 10s)
+2026-12-18 [01:33:58] NODE DỪNG  | FSM node đã ở LOI sau 8.0s (node tự dừng/khóa) -> luật kết thúc lần chạy, không gửi lệnh | temp=26.9°C (3 mẫu: [26.9, 26.5, 26.0]), valid=true, tuổi dữ liệu=0.2s, node=LOI
+2026-12-18 [01:33:59] KHÔNG CHẠY  | đang nghỉ tối thiểu 30s (còn 29s) | temp=26.9°C (3 mẫu: [26.9, 26.5, 26.0]), valid=true, tuổi dữ liệu=1.2s, node=LOI
+2026-12-18 [01:34:28] KÍCH HOẠT  | temp [38.1, 37.1, 36.0] > 25.0°C (3 mẫu), valid=true, dữ liệu 0.3s, node=DUNG -> gửi lệnh BẬT bơm, cmd_id=67546c03873a
+# cmd_ack_log:
+2026-12-18 01:33:50.533 | PUBLISHED      | cmd_id=85de9b7df7ff | cmd=ON user=luat_tu_dong topic=nhom01/node01/cmd qos=1 retain=False exp=1797532440 mid=7
+2026-12-18 01:33:50.584 | ACK_CONFIRMED  | cmd_id=85de9b7df7ff | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=54
+2026-12-18 01:33:57.695 | PUBLISHED      | cmd_id=f65118c001ea | cmd=FAULTTEST 20 user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797532447 mid=8
+2026-12-18 01:33:57.743 | ACK_CONFIRMED  | cmd_id=f65118c001ea | result=ok reason="vao LOI thu nghiem" node_state=LOI duplicate=False rtt_ms=50
+2026-12-18 01:33:57.934 | PUBLISHED      | cmd_id=62f8723defe2 | cmd=FAULTTEST 20 user=van_hanh topic=nhom01/node01/cmd qos=1 retain=False exp=1797532447 mid=9
+2026-12-18 01:33:57.979 | ACK_CONFIRMED  | cmd_id=62f8723defe2 | result=ok reason="vao LOI thu nghiem" node_state=LOI duplicate=False rtt_ms=44
+2026-12-18 01:34:28.635 | PUBLISHED      | cmd_id=67546c03873a | cmd=ON user=luat_tu_dong topic=nhom01/node01/cmd qos=1 retain=False exp=1797532478 mid=10
+2026-12-18 01:34:28.687 | ACK_CONFIRMED  | cmd_id=67546c03873a | result=ok reason="da bat bom" node_state=CHAY duplicate=False rtt_ms=55
+# node_log:
+2026-12-18 01:33:50.587 | [90703] CMD: ON id=85de9b7df7ff
+2026-12-18 01:33:50.589 | [90703] -> CHAY (duty=90%, toi da 20 s)
+2026-12-18 01:33:50.590 | [90703] ACK 85de9b7df7ff: ok (da bat bom)
+2026-12-18 01:33:57.744 | [97843] CMD: FAULTTEST 20 id=f65118c001ea
+2026-12-18 01:33:57.745 | [97843] THU NGHIEM: vao LOI 20 s
+2026-12-18 01:33:57.746 | [97843] -> LOI (thu nghiem khoa an toan)
+2026-12-18 01:33:57.747 | [97844] ACK f65118c001ea: ok (vao LOI thu nghiem)
+2026-12-18 01:33:57.981 | [98083] CMD: FAULTTEST 20 id=62f8723defe2
+2026-12-18 01:33:57.984 | [98083] THU NGHIEM: vao LOI 20 s
+2026-12-18 01:33:57.987 | [98083] -> LOI (thu nghiem khoa an toan)
+2026-12-18 01:33:57.988 | [98083] ACK 62f8723defe2: ok (vao LOI thu nghiem)
+2026-12-18 01:34:17.993 | [118102] -> DUNG (het loi, ve trang thai an toan)
+2026-12-18 01:34:28.689 | [128803] CMD: ON id=67546c03873a
+2026-12-18 01:34:28.691 | [128803] -> CHAY (duty=90%, toi da 20 s)
+2026-12-18 01:34:28.693 | [128803] ACK 67546c03873a: ok (da bat bom)
+# Nhận xét: node LỖI 01:33:57 -> bơm tắt ngay tại node; luật ghi NODE DỪNG và KHÔNG gửi lại ON;
+# LỖI hết 01:34:17, luật chỉ bật lại 01:34:28 khi node đã về DỪNG và dữ liệu mới vẫn > 25°C.
+# (Lần bấm nút bị gửi 2 lệnh FAULTTEST do bấm 2 lần; node xử lý cả hai, không ảnh hưởng kết quả.)
+
+### 3b. (CHƯA THỬ — BỔ SUNG SAU) Luật gửi BẬT trong lúc node đang LỖI
+# Kỳ vọng: 'KÍCH HOẠT | ... node=LOI -> gửi lệnh BẬT bơm' rồi 'BỊ CHẶN | ... node từ chối: dang LOI'
+# và node_log có 'TU CHOI: dang LOI', bơm không chạy. -> dán log thật vào đây sau khi chạy.

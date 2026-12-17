@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bài 7 — Luật tự động · nhà kính</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mut:#6b7280; --line:#e5e7eb;
+          --ok:#15803d; --okbg:#dcfce7; --wait:#a16207; --waitbg:#fef9c3;
+          --to:#9a3412; --tobg:#ffedd5; --rej:#b91c1c; --rejbg:#fee2e2; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 20px; background:#1f2937; color:#fff; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; flex:1; }
+  header input { padding:6px 8px; border-radius:6px; border:0; width:230px; }
+  header button { padding:6px 12px; border-radius:6px; border:0; cursor:pointer; }
+  main { max-width:1000px; margin:0 auto; padding:18px; display:grid; gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .card h2 { font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--mut); margin:0 0 10px; }
+  .vals { display:flex; gap:36px; flex-wrap:wrap; }
+  .val .n { font-size:40px; font-weight:650; font-variant-numeric:tabular-nums; }
+  .val .u { font-size:18px; color:var(--mut); margin-left:4px; }
+  .val .l { color:var(--mut); font-size:13px; }
+  .meta { margin-top:8px; color:var(--mut); font-size:13px; }
+  .banner { padding:10px 12px; border-radius:8px; margin-bottom:10px; font-weight:600; display:none; }
+  .banner.stale { display:block; background:var(--tobg); color:var(--to); }
+  .banner.none  { display:block; background:var(--rejbg); color:var(--rej); }
+  .dim .n { color:#9ca3af; }
+  .ctl { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .ctl button { padding:9px 16px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; font-weight:600; }
+  .ctl button:hover { background:#f3f4f6; }
+  .ctl input { width:70px; padding:8px; border-radius:8px; border:1px solid var(--line); }
+  .note { font-size:13px; color:var(--mut); margin-top:8px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--mut); font-weight:600; }
+  .b { display:inline-block; padding:2px 9px; border-radius:99px; font-weight:650; font-size:12.5px; white-space:nowrap; }
+  .pending { background:var(--waitbg); color:var(--wait); }
+  .confirmed, .confirmed_late { background:var(--okbg); color:var(--ok); }
+  .timeout { background:var(--tobg); color:var(--to); }
+  .rejected_node, .rejected_late, .denied { background:var(--rejbg); color:var(--rej); }
+  code { font-size:12px; }
+  /* ---- Máy trạng thái (giống Bài 4) ---- */
+  .conn { display:flex; align-items:center; gap:8px; font-weight:600; font-size:14px; }
+  .dot { width:11px; height:11px; border-radius:50%; background:#9ca3af; flex:none; }
+  .dot.ok { background:#16a34a; } .dot.warn { background:#d97706; } .dot.err { background:#dc2626; }
+  .fsm { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin:14px 0 18px; }
+  .pill { padding:12px 26px; border-radius:999px; border:1.5px solid var(--line); color:#4b5563;
+          font-weight:750; font-size:22px; letter-spacing:.02em; transition:all .25s; background:#fff; }
+  .pill.on.s0 { background:#5f6b66; border-color:#5f6b66; color:#fff; }
+  .pill.on.s1 { background:#2563eb; border-color:#2563eb; color:#fff; box-shadow:0 0 0 5px #2563eb33; }
+  .pill.on.s2 { background:#dc2626; border-color:#dc2626; color:#fff; box-shadow:0 0 0 5px #dc262633;
+                animation:blink 1s steps(2) infinite; }
+  @keyframes blink { 50% { opacity:.65; } }
+  .arrow { color:#9ca3af; font-size:20px; }
+  .arrow.end { font-size:20px; color:#4b5563; }
+  .bar { height:10px; background:#e5e7eb; border-radius:6px; overflow:hidden; }
+  .bar > div { height:100%; width:0; background:#2563eb; }
+  .pumprow { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; margin-top:14px; }
+  .pump { font-size:38px; font-weight:800; letter-spacing:.01em; }
+  .pump.run { color:#2563eb; } .pump.err { color:#dc2626; } .pump.cd { color:#b45309; }
+  .remain { color:#4b5563; font-size:16px; font-variant-numeric:tabular-nums; }
+  .remain b { color:var(--ink); }
+  .report { margin-top:14px; background:#f3f4f6; border-radius:8px; padding:10px 12px; color:#4b5563; font-size:14px; }
+  .fsmstale { opacity:.45; }
+  details { margin-top:14px; border-top:1px solid var(--line); padding-top:12px; }
+  summary { cursor:pointer; font-weight:650; color:#4b5563; font-size:14px; }
+  .hist { list-style:none; margin:8px 0 0; padding:0; font-size:13.5px; }
+  .hist li { padding:4px 0; border-bottom:1px dashed var(--line); font-variant-numeric:tabular-nums; }
+  .hist .tm { color:var(--mut); margin-right:8px; }
+  .kv2 { display:flex; gap:22px; flex-wrap:wrap; margin-top:10px; font-size:13px; color:var(--mut); }
+  .kv2 b { color:var(--ink); }
+  #log { height:240px; overflow:auto; background:#0b0d10; color:#c9d1d9; border-radius:8px; padding:10px;
+         font:12px/1.5 ui-monospace, Consolas, monospace; white-space:pre-wrap; word-break:break-all; }
+  #log .e { color:#ff7b72; } #log .w { color:#e3b341; } #log .c { color:#79c0ff; } #log .h { color:#7d8590; } #log .a { color:#7ee787; }
+  /* ---- Luật tự động (Bài 7) ---- */
+  .moderow { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  .modebadge { font-size:24px; font-weight:800; padding:8px 20px; border-radius:10px; letter-spacing:.02em; }
+  .modebadge.AUTO { background:#dbeafe; color:#1d4ed8; }
+  .modebadge.MANUAL { background:#f3f4f6; color:#374151; }
+  .modebtn { padding:9px 16px; border-radius:8px; border:1.5px solid var(--line); background:#fff; cursor:pointer; font-weight:700; }
+  .modebtn.sel { border-color:#1d4ed8; color:#1d4ed8; }
+  .ovr { display:none; margin-top:12px; padding:10px 12px; border-radius:8px; background:#fef3c7; color:#92400e; font-weight:650; }
+  .rulest { margin-top:12px; display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; }
+  .rulest .st { font-size:20px; font-weight:750; }
+  .rulest .st.RUNNING { color:#2563eb; } .rulest .st.BLOCKED { color:#dc2626; } .rulest .st.REST { color:#b45309; }
+  .rulecfg { margin-top:8px; font-size:13px; color:var(--mut); }
+  .ruleinfo { margin-top:4px; font-size:13px; color:#374151; font-family:ui-monospace, Consolas, monospace; }
+  #dec { margin-top:10px; max-height:220px; overflow:auto; background:#0b0d10; color:#c9d1d9; border-radius:8px;
+         padding:8px 10px; font:12px/1.55 ui-monospace, Consolas, monospace; }
+  #dec .k { color:#7ee787; } #dec .b { color:#ff7b72; } #dec .d { color:#e3b341; } #dec .m { color:#79c0ff; } #dec .q { color:#7d8590; }
+  .danger { border-color:#fecaca !important; color:#b91c1c; }
+  .legend { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:8px; font-size:12.5px; color:var(--mut); margin-top:10px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Nhà kính · node01 — luật tự động (Bài 7)</h1>
+  <input id="tok" type="password" placeholder="Token đăng nhập">
+  <button onclick="setTok()">Đăng nhập</button>
+  <span id="who" style="font-size:13px;opacity:.85"></span>
+</header>
+
+<main>
+  <section class="card" id="fsmcard">
+    <h2>Máy trạng thái (chạy an toàn trên ESP32)</h2>
+    <div class="conn"><span id="dot" class="dot"></span><span id="conn">Đang kết nối…</span></div>
+    <div id="fsmbody">
+      <div class="fsm">
+        <span id="p0" class="pill s0">DỪNG</span><span class="arrow">→</span>
+        <span id="p1" class="pill s1">CHẠY</span><span class="arrow">→</span>
+        <span id="p2" class="pill s2">LỖI</span><span class="arrow end">→ DỪNG</span>
+      </div>
+      <div class="bar"><div id="bar"></div></div>
+      <div class="pumprow">
+        <span id="pump" class="pump">—</span>
+        <span class="remain">Còn lại: <b id="rem">—</b> / giới hạn <b id="max">—</b></span>
+      </div>
+      <div class="report" id="report">Thiết bị báo: —</div>
+      <div class="kv2">
+        <span>Duty PWM: <b id="duty">—</b></span>
+        <span>Cảm biến: <b id="sv">—</b></span>
+        <span>Uptime node: <b id="up">—</b></span>
+        <span>WiFi: <b id="rssi">—</b></span>
+        <span>Nhịp task an toàn: <b id="beat">—</b></span>
+      </div>
+    </div>
+    <details open>
+      <summary>Lịch sử máy bơm (thiết bị báo về)</summary>
+      <ul class="hist" id="hist"><li>Chưa có chuyển trạng thái nào từ khi mở API.</li></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>Luật tự động (chạy trên server — node giữ quyền an toàn cuối cùng)</h2>
+    <div class="moderow">
+      <span>Chế độ:</span><span id="modebadge" class="modebadge MANUAL">—</span>
+      <button class="modebtn" id="bAUTO" onclick="setMode('AUTO')">Chuyển TỰ ĐỘNG</button>
+      <button class="modebtn" id="bMANUAL" onclick="setMode('MANUAL')">Chuyển THỦ CÔNG</button>
+    </div>
+    <div class="ovr" id="ovr"></div>
+    <div class="rulest"><span>Luật:</span><span class="st" id="rst">—</span><span id="rextra" style="color:var(--mut)"></span></div>
+    <div class="rulecfg" id="rcfg"></div>
+    <div class="ruleinfo" id="rinfo"></div>
+    <div id="dec"></div>
+    <div class="note">Ưu tiên: (1) FSM node luôn quyết định cuối; (2) THỦ CÔNG: luật không gửi lệnh; (3) đang TỰ ĐỘNG mà
+      người vận hành bấm ON/OFF/PWM → thủ công ghi đè tạm thời rồi quay lại tự động; (4) OFF luôn được chấp nhận.
+      Đổi chế độ không gửi gì xuống node nên không bỏ được khóa LỖI.</div>
+  </section>
+
+  <section class="card">
+    <h2>Số đo mới nhất (từ DB Bài 5)</h2>
+    <div id="banner" class="banner"></div>
+    <div class="vals" id="vals">
+      <div class="val"><div class="l">Nhiệt độ</div><span class="n" id="t">--</span><span class="u">°C</span></div>
+      <div class="val"><div class="l">Độ ẩm</div><span class="n" id="h">--</span><span class="u">%RH</span></div>
+    </div>
+    <div class="meta" id="meta">Chưa đăng nhập.</div>
+  </section>
+
+  <section class="card">
+    <h2>Điều khiển bơm</h2>
+    <div class="ctl">
+      <button onclick="send('ON')">Bật bơm (ON)</button>
+      <button onclick="send('OFF')">Tắt bơm (OFF)</button>
+      <button onclick="send('STATUS')">STATUS</button>
+      <span style="margin-left:8px">PWM</span><input id="pwm" type="number" min="1" max="100" value="60">
+      <button onclick="send('PWM '+document.getElementById('pwm').value)">Đặt PWM</button>
+      <button class="danger" onclick="send('FAULTTEST 20')" title="Đưa FSM node vào LỖI 20 giây để thử ca khóa an toàn">Giả lập LỖI 20 s (thử khóa)</button>
+    </div>
+    <div class="note">Bấm nút chỉ GỬI yêu cầu. "Đã xác nhận" chỉ hiện khi node gửi ack đúng <b>node01</b> + đúng
+      <b>cmd_id</b> + kết quả <b>ok</b>. Ack xác nhận node đã đặt đầu ra điều khiển, chưa chứng minh bơm có nước chảy.</div>
+  </section>
+
+  <section class="card">
+    <h2>Lịch sử lệnh</h2>
+    <table>
+      <thead><tr><th>Gửi lúc</th><th>Lệnh</th><th>cmd_id</th><th>Người gửi</th><th>Trạng thái</th><th>Chi tiết</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="6">—</td></tr></tbody>
+    </table>
+    <div class="legend">
+      <div><span class="b pending">Đang chờ</span> đã gửi, chưa có ack</div>
+      <div><span class="b confirmed">Đã xác nhận</span> ack đúng node/cmd_id, kết quả ok</div>
+      <div><span class="b timeout">Quá hạn</span> hết thời gian chờ ack — CHƯA RÕ node có làm hay không</div>
+      <div><span class="b rejected_node">Bị từ chối</span> API chặn (sai quyền) hoặc node từ chối vì an toàn</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Log từ ESP32 (topic nhom01/node01/log) — truy vết lệnh</h2>
+    <div id="log"></div>
+  </section>
+</main>
+
+<script>
+let TOKEN = sessionStorage.getItem("tok") || "";
+const denied = [];   // yêu cầu bị API chặn: không có cmd_id, không đi tới broker
+
+
+const LABEL = {
+  pending: "Đang chờ", confirmed: "Đã xác nhận", timeout: "Quá hạn",
+  rejected_node: "Bị từ chối (node)", confirmed_late: "Xác nhận muộn",
+  rejected_late: "Từ chối muộn", denied: "Bị từ chối (API)"
+};
+
+function setTok() { TOKEN = document.getElementById("tok").value.trim(); sessionStorage.setItem("tok", TOKEN); tick(); }
+function H() { return { "Authorization": "Bearer " + TOKEN, "Content-Type": "application/json" }; }
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function hhmmss(s) { return s ? s.slice(11) : ""; }
+
+async function send(cmd) {
+  const t0 = new Date();
+  try {
+    const r = await fetch("/api/cmd", { method: "POST", headers: H(), body: JSON.stringify({ cmd }) });
+    const j = await r.json();
+    if (r.status === 401 || r.status === 403) {
+      denied.unshift({ sent_str: t0.toTimeString().slice(0, 8), cmd, code: r.status, msg: j.error });
+    } else if (r.status !== 202) {
+      alert("Không gửi được (" + r.status + "): " + (j.error || ""));
+    }
+  } catch (e) { alert("Không gọi được API: " + e); }
+  loadCmds();
+}
+
+async function loadLatest() {
+  const banner = document.getElementById("banner"), vals = document.getElementById("vals"), meta = document.getElementById("meta");
+  let j;
+  try {
+    const r = await fetch("/api/latest", { headers: H(), cache: "no-store" });
+    if (r.status === 401) { meta.textContent = "Token không hợp lệ — nhập token để xem."; document.getElementById("who").textContent = ""; return; }
+    j = await r.json();
+  } catch (e) {
+    banner.className = "banner none"; banner.textContent = "Không kết nối được tới API/server.";
+    vals.classList.add("dim"); return;
+  }
+  document.getElementById("who").textContent = `Đăng nhập: ${j.user} (${j.role})` + (j.mqtt_ok ? "" : " · API mất kết nối broker");
+  if (!j.has_data) {
+    banner.className = "banner none"; banner.textContent = "Chưa có dữ liệu nào từ node01. " + (j.error || "");
+    vals.classList.add("dim"); document.getElementById("t").textContent = "--"; document.getElementById("h").textContent = "--";
+    meta.textContent = ""; return;
+  }
+  const show = j.quality === "missing" && j.last_ok ? j.last_ok : j;
+  document.getElementById("t").textContent = show.temp == null ? "--" : show.temp.toFixed(1);
+  document.getElementById("h").textContent = show.hum == null ? "--" : show.hum.toFixed(1);
+  if (j.stale) {
+    banner.className = "banner stale";
+    banner.textContent = `⚠ Dữ liệu đã cũ: ${Math.round(j.age_s)} giây chưa nhận bản tin mới (ngưỡng 30 s). ` +
+      "Số bên dưới là giá trị cuối cùng, KHÔNG phải số đo hiện tại. Chưa đủ căn cứ kết luận node mất kết nối.";
+    vals.classList.add("dim");
+  } else if (j.quality === "missing") {
+    banner.className = "banner stale";
+    banner.textContent = "⚠ Bản tin mới nhất không có giá trị đo (cảm biến trả lỗi). Đang hiện giá trị hợp lệ gần nhất lúc " + j.last_ok?.rx_str;
+    vals.classList.add("dim");
+  } else { banner.className = "banner"; vals.classList.remove("dim"); }
+  meta.textContent = `Cập nhật lúc ${j.rx_str} (${j.age_s} giây trước, giờ server nhận) · giờ server ${j.server_time}`;
+}
+
+async function loadCmds() {
+  let list = [];
+  try {
+    const r = await fetch("/api/commands", { headers: H(), cache: "no-store" });
+    if (r.ok) list = (await r.json()).commands;
+  } catch (e) { }
+  const rows = [];
+  for (const d of denied.slice(0, 5))
+    rows.push(`<tr><td>${esc(d.sent_str)}</td><td>${esc(d.cmd)}</td><td>— (không tạo)</td><td>—</td>
+      <td><span class="b denied">${LABEL.denied}</span></td><td>HTTP ${d.code}: ${esc(d.msg)}</td></tr>`);
+  for (const c of list) {
+    let det = "";
+    if (c.status === "pending") det = `chờ ack… còn ${c.wait_left}s`;
+    else if (c.status === "timeout") det = "không nhận được ack trong thời gian chờ — chưa xác nhận, không có nghĩa là bơm đã tắt hay đã bật";
+    else det = `ack lúc ${hhmmss(c.ack_str)}: ${esc(c.ack_result)} — ${esc(c.ack_reason)} (node: ${esc(c.ack_state)})`;
+    rows.push(`<tr><td>${hhmmss(c.sent_str)}</td><td>${esc(c.cmd)}</td><td><code>${esc(c.cmd_id)}</code></td>
+      <td>${esc(c.user)}</td><td><span class="b ${c.status}">${LABEL[c.status] || c.status}</span></td><td>${det}</td></tr>`);
+  }
+  document.getElementById("rows").innerHTML = rows.join("") || '<tr><td colspan="6">Chưa có lệnh.</td></tr>';
+}
+
+// ================= MÁY TRẠNG THÁI (cập nhật ~3 lần/giây, vẽ mượt từng khung hình) =================
+const $ = id => document.getElementById(id);
+const STALE_MS = 3000;          // state gửi mỗi 0.5 s; quá 3 s không có -> số liệu FSM là CŨ
+let base = null, since = 0, liveFails = 0;
+
+function setConn(cls, text) { $("dot").className = "dot " + cls; $("conn").textContent = text; }
+
+function addLog(t, s) {
+  const el = $("log"), d = document.createElement("div");
+  d.textContent = t + "  " + s;
+  if (/LOI|NaN|TU CHOI|that bai|mat ket noi|rejected/.test(s)) d.className = "e";
+  else if (/ACK .*: ok/.test(s)) d.className = "a";
+  else if (/CMD:/.test(s)) d.className = "c";
+  else if (/HB:/.test(s)) d.className = "h";
+  else if (/->|DROP|TRUNG/.test(s)) d.className = "w";
+  const stick = el.scrollTop + el.clientHeight >= el.scrollHeight - 30;
+  el.appendChild(d);
+  while (el.childElementCount > 600) el.removeChild(el.firstChild);
+  if (stick) el.scrollTop = el.scrollHeight;
+}
+
+function fmtUp(ms) {
+  const s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60);
+  return (h ? h + " h " : "") + m + " ph " + (s % 60) + " s";
+}
+
+async function pollLive() {
+  if (!TOKEN) { setTimeout(pollLive, 500); return; }
+  const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 2500);
+  try {
+    const r = await fetch("/api/live?since=" + since, { headers: H(), signal: ctl.signal, cache: "no-store" });
+    if (r.status === 401) { setConn("err", "Token không hợp lệ"); throw 0; }
+    const d = await r.json();
+    liveFails = 0;
+    (d.logs || []).forEach(l => addLog(l[1], l[2]));
+    since = d.last_id;
+
+    let stale = false;
+    if (!d.mqtt_ok) { setConn("err", "API mất kết nối broker — đang thử lại"); stale = true; }
+    else if (d.node_status === "offline") { setConn("err", "ESP32 OFFLINE (broker báo LWT)"); stale = true; }
+    else if (d.state_age_ms === null) setConn("warn", "Đã nối broker, chưa nhận trạng thái từ ESP32…");
+    else if (d.state_age_ms > STALE_MS) { stale = true; setConn("warn", `Ngưng nhận trạng thái ${Math.round(d.state_age_ms / 1000)} s — hình bên dưới là trạng thái CŨ`); }
+    else setConn("ok", "Đang nhận trạng thái trực tiếp từ ESP32 (mỗi 0,5 s)");
+    $("fsmbody").classList.toggle("fsmstale", stale);
+
+    const s = d.state;
+    if (s) {
+      [0, 1, 2].forEach(i => $("p" + i).classList.toggle("on", s.st === i));
+      base = { s, t0: performance.now() - (d.state_age_ms || 0), stale };
+      $("max").textContent = (s.max / 1000) + " s";
+      $("duty").textContent = s.duty + " %";
+      $("sv").textContent = s.sv ? "hợp lệ" : "LỖI (NaN)";
+      $("sv").style.color = s.sv ? "" : "#dc2626";
+      $("up").textContent = fmtUp(s.up);
+      $("rssi").textContent = s.rssi + " dBm";
+      $("beat").textContent = s.beat;
+    }
+    const tr = d.transitions || [];
+    if (tr.length) {
+      const x = tr[0];
+      $("report").textContent = `Thiết bị báo lúc ${x.t}: ${x.from ? x.from_vn + " → " : ""}${x.to_vn}: ${x.reason}`;
+      $("hist").innerHTML = tr.map(x => `<li><span class="tm">${esc(x.t)}</span>${x.from ? esc(x.from_vn) + " → " : ""}<b>${esc(x.to_vn)}</b> — ${esc(x.reason)}</li>`).join("");
+    }
+  } catch (e) {
+    if (++liveFails >= 4) { setConn("err", "Không gọi được API (server còn chạy không?)"); $("fsmbody").classList.add("fsmstale"); }
+  } finally {
+    clearTimeout(to);
+    setTimeout(pollLive, 300);
+  }
+}
+
+// Vẽ mỗi khung hình: nội suy thời gian còn lại giữa 2 bản tin state, tối đa 1,5 s
+// (mất dữ liệu thì đồng hồ DỪNG lại, không "tự chạy tiếp" như thể vẫn đang sống).
+function animate() {
+  if (base) {
+    const s = base.s, el = base.stale ? 0 : Math.min(performance.now() - base.t0, 1500);
+    const rem = s.st === 1 ? Math.max(0, s.rem - el) : 0;
+    const cd = s.st === 0 ? Math.max(0, s.cd - el) : 0;
+    const p = $("pump"), b = $("bar");
+    if (s.st === 1) {
+      p.textContent = `BƠM ĐANG CHẠY (${s.duty}%)`; p.className = "pump run";
+      $("rem").textContent = (rem / 1000).toFixed(1) + " s";
+      b.style.background = "#2563eb"; b.style.width = (100 * (s.max - rem) / s.max) + "%";
+    } else if (s.st === 2) {
+      p.textContent = "LỖI — BƠM TẮT"; p.className = "pump err";
+      $("rem").textContent = "—";
+      b.style.background = "#dc2626"; b.style.width = "100%";
+    } else if (cd > 0) {
+      p.textContent = `BƠM TẮT — COOLDOWN ${(cd / 1000).toFixed(1)} s`; p.className = "pump cd";
+      $("rem").textContent = "—";
+      b.style.background = "#d97706"; b.style.width = (100 * cd / s.cdmax) + "%";
+    } else {
+      p.textContent = "BƠM TẮT"; p.className = "pump";
+      $("rem").textContent = "—"; b.style.width = "0%";
+    }
+  }
+  requestAnimationFrame(animate);
+}
+
+// ================= LUẬT TỰ ĐỘNG (Bài 7) =================
+async function setMode(m) {
+  try {
+    const r = await fetch("/api/mode", { method: "POST", headers: H(), body: JSON.stringify({ mode: m }) });
+    if (!r.ok) alert("Không đổi được chế độ (HTTP " + r.status + ")");
+  } catch (e) { alert("Không gọi được API: " + e); }
+  loadRule();
+}
+
+async function loadRule() {
+  if (!TOKEN) return;
+  let d;
+  try { const r = await fetch("/api/rule", { headers: H(), cache: "no-store" }); if (!r.ok) return; d = await r.json(); }
+  catch (e) { return; }
+  const mb = $("modebadge");
+  mb.textContent = d.mode === "AUTO" ? "TỰ ĐỘNG" : "THỦ CÔNG"; mb.className = "modebadge " + d.mode;
+  $("bAUTO").classList.toggle("sel", d.mode === "AUTO"); $("bMANUAL").classList.toggle("sel", d.mode === "MANUAL");
+  const o = $("ovr");
+  if (d.mode === "AUTO" && d.override_left > 0) {
+    o.style.display = "block";
+    o.textContent = `✋ Thủ công đang ghi đè (${d.override_by}) — luật tạm dừng, còn ${Math.ceil(d.override_left)} s rồi quay lại TỰ ĐỘNG`;
+  } else o.style.display = "none";
+  const r = d.rule;
+  $("rst").textContent = d.mode === "MANUAL" ? "Tạm dừng (chế độ thủ công)" : r.state_vn;
+  $("rst").className = "st " + (d.mode === "MANUAL" ? "" : r.state);
+  let ex = "";
+  if (r.run_left !== undefined) ex = `còn ${r.run_left.toFixed(0)} s (giới hạn luật)`;
+  if (r.rest_left !== undefined) ex = `còn ${r.rest_left.toFixed(0)} s nghỉ`;
+  if (r.retry_left !== undefined) ex = `thử lại sau ${r.retry_left.toFixed(0)} s`;
+  $("rextra").textContent = ex + ` · đã kích hoạt ${r.activations} lần`;
+  $("rcfg").textContent = "Luật: " + r.config;
+  $("rinfo").textContent = r.info ? "Dữ liệu vòng gần nhất: " + r.info : "";
+  $("dec").innerHTML = (d.decisions || []).map(l => {
+    const tag = l.slice(11, 22);          // nhãn sau "[hh:mm:ss] "
+    const c = /KÍCH HOẠT|ACK OK/.test(tag) ? "k" : /BỊ CHẶN|LỖI/.test(tag) ? "b"
+            : /DỪNG|GHI ĐÈ|BÀN GIAO|CẢNH BÁO|ACK MUỘN/.test(tag) ? "d" : /CHẾ ĐỘ|KHỞI ĐỘNG/.test(tag) ? "m" : "q";
+    return `<div class="${c}">${esc(l)}</div>`;
+  }).join("") || '<div class="q">Chưa có quyết định nào.</div>';
+}
+
+function tick() { if (TOKEN) { loadLatest(); loadCmds(); loadRule(); } }
+document.getElementById("tok").value = TOKEN;
+tick();
+setInterval(loadLatest, 2000);
+setInterval(loadCmds, 700);
+setInterval(loadRule, 1000);
+pollLive();
+animate();
+</script>
+</body>
+</html>
